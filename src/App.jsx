@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { assess, formatChecked, formatWhen, statusLine, targetCopy } from "./model.js";
+import { assess, daysUntil, formatChecked, formatWhen } from "./model.js";
 import snapshot from "./snapshot.json";
 
 export default function App() {
@@ -54,21 +54,9 @@ export default function App() {
           <img src="/starbase.jpg" alt="A stacked Starship stands beside its launch tower over the Texas coast." />
         </div>
         <div className="hull">
-          <p className="target">{targetCopy(report)}</p>
-          <p className="status">{statusLine(report)}</p>
-          <p className="vehicles">
-            <strong>{report.flight.vehicles.ship.name}</strong>
-            <span>and</span>
-            <strong>{report.flight.vehicles.booster.name}</strong>
-          </p>
-          <p className="fine">{report.flight.officialNames ? "SpaceX has named this pair." : "Trackers name this pair. SpaceX has not posted a mission page."}</p>
-          <h2 id="path-title">Path to launch</h2>
-          <p className="legend">
-            <span className="done">Done</span>
-            <span className="underway">Now</span>
-            <span className="ahead">Ahead</span>
-            <span className="count">{report.counts.done} of {report.counts.total}</span>
-          </p>
+          <p className="target">{shortTarget(report)}</p>
+          <p className="vehicles">{report.flight.vehicles.ship.name} · {report.flight.vehicles.booster.name}</p>
+          <h2 id="path-title">Path <span>{report.counts.done}/{report.counts.total}</span></h2>
           <ol className="timeline" aria-labelledby="path-title">
             {steps.map((item, index) => {
               const previous = steps[index - 1];
@@ -82,16 +70,14 @@ export default function App() {
                     aria-current={item.status === "underway" ? "step" : undefined}
                     onClick={() => setOpen(open === item.id ? null : item.id)}
                   >
-                    <time dateTime={item.when || undefined}>{item.when ? formatWhen(item.when) : "—"}</time>
+                    <time dateTime={item.when || undefined}>{item.when ? formatWhen(item.when) : ""}</time>
                     <span className="dot" aria-hidden="true" />
-                    <span>
-                      <strong>{item.title}</strong>
-                      <small>{item.detail}</small>
-                    </span>
+                    <strong>{labelFor(item.id)}</strong>
+                    {item.status === "underway" && <em>Now</em>}
                   </button>
                   {open === item.id && (
                     <div className="evidence">
-                      {item.evidence.length === 0 && <p>Nothing public has checked this off yet.</p>}
+                      {item.evidence.length === 0 && <p>Not yet.</p>}
                       {item.evidence.map((entry) => (
                         <article key={`${entry.href}-${entry.when}`}>
                           <blockquote>{entry.quote}</blockquote>
@@ -118,21 +104,20 @@ export default function App() {
       <section className="posts" aria-labelledby="posts-title">
         <h2 id="posts-title">Latest on X</h2>
         {(data.posts || []).map((post) => (
-          <article key={post.id}>
-            <header>
-              {post.avatar && <img src={post.avatar} alt="" />}
-              <p><strong>{post.name}</strong><span>@{post.handle}</span></p>
+          <a key={post.id} href={post.href} target="_blank" rel="noreferrer">
+            {post.avatar && <img src={post.avatar} alt="" />}
+            <span>
+              <strong>@{post.handle}</strong>
               <time dateTime={post.createdAt}>{formatWhen(post.createdAt)}</time>
-            </header>
-            <p>{post.text}</p>
-            <a href={post.href} target="_blank" rel="noreferrer">Open on X</a>
-          </article>
+              <em>{post.text}</em>
+            </span>
+          </a>
         ))}
       </section>
 
       <footer>
         <p aria-live="polite">{notice || (fresh ? `Checked ${formatChecked(data.checkedAt)}.` : `Saved check from ${formatChecked(data.checkedAt)}.`)}</p>
-        <p>Flight record from <a href="https://starshipdesk.com/flights/F16/">Starship Desk</a>. Posts are read from X and belong to their authors. Photograph by SpaceX on <a href="https://www.flickr.com/photos/spacex/52822624215/">Flickr</a>, CC BY-NC 2.0. It shows an earlier stacked vehicle, not Flight 16.</p>
+        <p><a href="https://starshipdesk.com/flights/F16/">Starship Desk</a> · <a href="https://www.flickr.com/photos/spacex/52822624215/">SpaceX photo</a></p>
       </footer>
     </main>
   );
@@ -149,7 +134,35 @@ function timelineSteps(items) {
 }
 
 function stageLabel(status) {
-  if (status === "done") return "Already done";
-  if (status === "underway") return "Happening now";
-  return "Still to come";
+  if (status === "done") return "Done";
+  if (status === "underway") return "Now";
+  return "Next";
+}
+
+const LABELS = {
+  "ship-cryo": "Ship cold proof",
+  "booster-cryo": "Booster cold proof",
+  "ship-fires": "Ship engine tests",
+  "booster-fire": "Booster static fire",
+  target: "Earliest day",
+  "booster-off-pad": "Off the pad",
+  "ship-to-pad": "Ship to the pad",
+  stack: "Stack the ship",
+  window: "Launch time",
+  authorization: "FAA licence",
+  liftoff: "Liftoff",
+};
+
+function labelFor(id) {
+  return LABELS[id] || id;
+}
+
+function shortTarget(report) {
+  if (!report.flight.target) return "No date yet";
+  const day = formatWhen(report.flight.target);
+  const days = daysUntil(report.flight.target);
+  if (days > 1) return `${day} · ${days} days`;
+  if (days === 1) return `${day} · tomorrow`;
+  if (days === 0) return `${day} · today`;
+  return `${day} · passed`;
 }
