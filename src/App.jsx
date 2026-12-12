@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { flight17 } from "./flight17.js";
 import { assess, formatWhen, planSummary } from "./model.js";
+import { applyFlight16, applyFlight17, noteWithPost, targetFromPosts } from "./xposts.js";
 import snapshot from "./snapshot.json";
 
 const LABELS = {
@@ -25,7 +26,8 @@ export default function App() {
   const [open, setOpen] = useState(null);
   const gesture = useRef(null);
   const report = useMemo(() => assess(data.claims), [data]);
-  const current = page === 0 ? flight16View(report) : flight17View();
+  const posts = data.posts || [];
+  const current = page === 0 ? flight16View(report, posts) : flight17View(posts);
 
   async function refresh() {
     setBusy(true);
@@ -82,8 +84,8 @@ export default function App() {
 
       <div className="deck" onPointerDown={onPointerDown} onPointerUp={onPointerUp} onPointerCancel={() => { gesture.current = null; }}>
         <div className="reel" style={{ transform: `translateX(-${page * 100}%)` }}>
-          <FlightSlide view={flight16View(report)} active={page === 0} open={open} onToggle={setOpen} />
-          <FlightSlide view={flight17View()} active={page === 1} open={open} onToggle={setOpen} />
+          <FlightSlide view={flight16View(report, posts)} active={page === 0} open={open} onToggle={setOpen} />
+          <FlightSlide view={flight17View(posts)} active={page === 1} open={open} onToggle={setOpen} />
         </div>
       </div>
     </main>
@@ -154,41 +156,44 @@ function FlightSlide({ view, active, open, onToggle }) {
   );
 }
 
-function flight16View(report) {
-  const steps = planSummary(report.items, report.flight.target).map((item) => ({
+function flight16View(report, posts) {
+  const target = targetFromPosts(posts, report.flight.target);
+  const steps = planSummary(applyFlight16(report.items, posts), target).map((item) => ({
     ...item,
     label: LABELS[item.id] || item.title,
   }));
-  const day = report.flight.target ? spokenDay(report.flight.target) : "";
+  const day = target ? spokenDay(target) : "";
+  const base = day
+    ? `Estimated date is the ${day}. These are the things that need to happen, and the dates we expect them.`
+    : "No estimated date yet. These are the things that need to happen.";
   return {
     id: "F16",
     name: "Flight 16",
     site: report.flight.site,
     vehicles: `${report.flight.vehicles.ship.name} · ${report.flight.vehicles.booster.name}`,
     headline: day ? `Estimated ${day}` : "No date yet",
-    note: day
-      ? `Estimated date is the ${day}. These are the things that need to happen, and the dates we expect them.`
-      : "No estimated date yet. These are the things that need to happen.",
-    burn: report.counts.done / report.counts.total,
-    done: report.counts.done,
-    total: report.counts.total,
+    note: noteWithPost(base, posts, "F16"),
+    burn: steps.filter((item) => item.status === "done").length / steps.length,
+    done: steps.filter((item) => item.status === "done").length,
+    total: steps.length,
     steps,
   };
 }
 
-function flight17View() {
-  const done = flight17.steps.filter((item) => item.status === "done").length;
+function flight17View(posts) {
+  const steps = applyFlight17(flight17.steps, posts);
+  const done = steps.filter((item) => item.status === "done").length;
   return {
     id: flight17.id,
     name: flight17.name,
     site: flight17.site,
     vehicles: flight17.vehicles,
     headline: flight17.headline,
-    note: flight17.note,
-    burn: done / flight17.steps.length,
+    note: noteWithPost(flight17.note, posts, "F17"),
+    burn: done / steps.length,
     done,
-    total: flight17.steps.length,
-    steps: flight17.steps,
+    total: steps.length,
+    steps,
   };
 }
 
