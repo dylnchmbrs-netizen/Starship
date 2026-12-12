@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { assess, choosePostIds, daysUntil, safeAvatar, safeUrl, statusLine, targetCopy } from "./model.js";
+import { assess, choosePostIds, daysUntil, planSummary, safeAvatar, safeUrl, statusLine, targetCopy } from "./model.js";
 
 const now = new Date("2026-12-12T15:00:00Z");
 
@@ -182,6 +182,20 @@ test("only https links and X avatars are accepted", () => {
   assert.equal(safeUrl("https://x.com/SpaceX/status/1"), "https://x.com/SpaceX/status/1");
   assert.equal(safeAvatar("https://pbs.twimg.com/profile.jpg"), "https://pbs.twimg.com/profile.jpg");
   assert.equal(safeAvatar("https://example.com/profile.jpg"), null);
+});
+
+test("upcoming steps get forecast dates counted back from the earliest day", () => {
+  const report = assess(record());
+  const plan = planSummary(report.items, report.flight.target, now);
+  const when = Object.fromEntries(plan.map((item) => [item.id, item.when]));
+  assert.equal(when.liftoff, "2026-12-20");
+  assert.equal(when.stack, "2026-12-19");
+  assert.equal(when["ship-to-pad"], "2026-12-18");
+  assert.equal(when.authorization, "2026-12-18");
+  assert.equal(when.window, "2026-12-17");
+  assert.equal(plan.find((item) => item.id === "liftoff").predicted, true);
+  assert.equal(plan.find((item) => item.id === "booster-fire").predicted, false);
+  assert.equal(plan.at(-1).id, "liftoff");
 });
 
 test("an empty record leaves every checkpoint ahead", () => {
