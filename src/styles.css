@@ -91,6 +91,7 @@ header > button:disabled { color: var(--dim); }
 .nose .place { color: #3e4a3a; }
 
 .window {
+  display: block;
   position: relative;
   z-index: 1;
   width: 7.4rem;
@@ -140,7 +141,7 @@ header > button:disabled { color: var(--dim); }
 }
 .hull h2 span { color: var(--dim); }
 
-.timeline { --rail: 4.05rem; list-style: none; margin: 0; padding: 0; }
+.timeline { --rail: 4.55rem; list-style: none; margin: 0; padding: 0; }
 .timeline li { position: relative; }
 .timeline li::after {
   content: "";
@@ -152,24 +153,15 @@ header > button:disabled { color: var(--dim); }
   width: 3px;
   background: #34392e;
 }
-.timeline li:first-child::after { top: 1.85rem; }
+.timeline li:first-child::after { top: 1.15rem; }
 .timeline li:last-child::after { bottom: auto; height: 1.2rem; }
 .timeline li.done::after { background: var(--done); }
 .timeline li.underway::after { background: linear-gradient(var(--done), var(--done) 2.45rem, #34392e 2.45rem); }
-.stage {
-  margin: .7rem 0 0 5.15rem;
-  color: var(--dim);
-  font-family: "Barlow Condensed", sans-serif;
-  font-size: .95rem;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-.timeline li:first-child .stage { margin-top: 0; }
 .timeline button {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 3.05rem 1.55rem minmax(0, 1fr) auto;
+  grid-template-columns: 3.7rem 1.45rem minmax(0, 1fr) auto;
   column-gap: .35rem;
   align-items: center;
   width: 100%;
@@ -194,6 +186,7 @@ header > button:disabled { color: var(--dim); }
   color: var(--dim);
   text-align: right;
 }
+.timeline time.predicted { color: #f0c9a4; }
 .timeline em {
   margin-left: .4rem;
   padding: .12rem .45rem;
@@ -227,7 +220,7 @@ header > button:disabled { color: var(--dim); }
 }
 blockquote { margin: 0 0 .4rem; }
 .evidence p { margin: 0; color: var(--dim); }
-.evidence a, .posts a { color: var(--copper); }
+.evidence a { color: var(--copper); }
 
 .fin {
   position: absolute;
@@ -269,36 +262,6 @@ blockquote { margin: 0 0 .4rem; }
 }
 .engines span:nth-child(2)::after { height: calc(1rem + (var(--burn) * 3.4rem)); animation-delay: .2s; }
 
-.posts { display: grid; gap: .55rem; margin-top: 1.4rem; }
-.posts h2 { margin: 0; font-size: 1.05rem; }
-.posts a {
-  display: grid;
-  grid-template-columns: 2rem 1fr;
-  gap: .6rem;
-  align-items: center;
-  padding: .65rem .75rem;
-  border: 1px solid var(--line);
-  border-radius: .8rem;
-  background: var(--paper);
-  color: inherit;
-  text-decoration: none;
-}
-.posts img { width: 2rem; height: 2rem; border-radius: 50%; }
-.posts strong, .posts time, .posts em { display: block; }
-.posts time { color: var(--dim); font-size: .8rem; }
-.posts em {
-  display: -webkit-box;
-  margin-top: .1rem;
-  overflow: hidden;
-  color: var(--muted);
-  font-style: normal;
-  line-height: 1.3;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-}
-
-footer { margin-top: 1.3rem; color: var(--dim); font-size: .85rem; }
-footer a { color: var(--muted); }
 :focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
 
 @keyframes flicker {
@@ -307,9 +270,8 @@ footer a { color: var(--muted); }
 @media (max-width: 380px) {
   .nose, .hull { margin-right: 1.25rem; margin-left: 1.25rem; }
   .engines { right: 1.25rem; left: 1.25rem; }
-  .timeline { --rail: 3.7rem; }
-  .timeline button { grid-template-columns: 2.7rem 1.4rem minmax(0, 1fr) auto; }
-  .stage { margin-left: 4.55rem; }
+  .timeline { --rail: 4.15rem; }
+  .timeline button { grid-template-columns: 3.3rem 1.35rem minmax(0, 1fr) auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   .engines span::after { animation: none; }

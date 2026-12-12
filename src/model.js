@@ -206,6 +206,33 @@ export function targetCopy(report, now = new Date()) {
   return `${day} was the earliest day in the notices. It has passed, and there is still no SpaceX launch time.`;
 }
 
+const FORECAST_DAYS_BEFORE_LAUNCH = {
+  window: 3,
+  "ship-to-pad": 2,
+  authorization: 2,
+  stack: 1,
+  liftoff: 0,
+};
+
+export function planSummary(items, target, now = new Date()) {
+  const today = londonDay(now);
+  const dated = (items || []).map((item, index) => {
+    const actual = (item.evidence || []).map((entry) => entry.when).filter(Boolean).sort().at(-1) || "";
+    if (item.status !== "ahead" || actual) return { ...item, when: actual, predicted: false, index };
+    const lead = FORECAST_DAYS_BEFORE_LAUNCH[item.id];
+    if (!target || lead === undefined) return { ...item, when: "", predicted: false, index };
+    const forecast = shiftDay(target, -lead);
+    return { ...item, when: forecast < today ? today : forecast, predicted: true, index };
+  });
+  return dated.sort((a, b) => (a.when || "9999").localeCompare(b.when || "9999") || a.index - b.index);
+}
+
+function shiftDay(day, delta) {
+  const date = new Date(`${day}T12:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + delta);
+  return date.toISOString().slice(0, 10);
+}
+
 export function daysUntil(day, now = new Date()) {
   const target = Date.parse(`${day}T00:00:00Z`);
   const current = Date.parse(`${londonDay(now)}T00:00:00Z`);
