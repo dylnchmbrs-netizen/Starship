@@ -1,0 +1,3160 @@
+{
+  "checkedAt": "2026-12-12T12:54:04.141Z",
+  "sourceUpdated": "2026-12-12T12:12:00+00:00",
+  "claims": [
+    {
+      "id": "c-cf675bda3ae3",
+      "date": "2026-12-11",
+      "seq": 0,
+      "summary": "FAA NOTAM P6288/26 replaced P6201/26 on 11 Dec 2026 as the Flight 16 NOTAM for the Hawaii contingency reentry area, moving its start to 20 Dec. It covers the Fukuoka ACC (Japan) region of the western Pacific, \"DUE TO AN AEROSPACE FLIGHT ACTIVITY\", surface to unlimited, daily 23:45 to 03:16 UTC from 20 to 27 Dec 2026. Space Notices notes SpaceX has not confirmed a new date. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "P6288/26"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceNotices/status/2131353491721650363",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-11",
+          "quote": "The Hawaii NOTAM for Starship Flight 16 was replaced and now indicates that the launch has been delayed to NET December 20. This date has not officially been confirmed by SpaceX"
+        },
+        {
+          "url": "https://x.com/FronteraSpacial/status/2131354564116861183",
+          "by": "@FronteraSpacial",
+          "posted": "2026-12-11",
+          "quote": "Se ha actualizado el NOTAM que cubre el área de contingencia de Hawaii, indicando que el vuelo 16 de Starship será no antes del 20 de diciembre"
+        }
+      ]
+    },
+    {
+      "id": "c-09c04a6ecf8a",
+      "date": "2026-12-11",
+      "seq": 0,
+      "summary": "FAA NOTAM A1601/26 for the Tahiti ACC (French Polynesia) region of the South Pacific reads \"TEMPORARY DANGER AREA DUE TO SPACE DEBRIS REENTRY OF SPACEX STARSHIP FLT-16\", surface to unlimited, daily 06:27 to 09:52 UTC from 17 to 23 Dec 2026. Space Notices first reported it at 01:31 UTC on 11 Dec and counts it under the Chile contingency reentry area. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A1601/26"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceNotices/status/2131200131571798452",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-11",
+          "quote": "The first Starship Flight 16 NOTAMs for the Chile and Hawaii contingency reentry areas have been posted. These still allow a launch on December 16"
+        },
+        {
+          "url": "https://x.com/ARealRocketMan/status/2131212372438126751",
+          "by": "@ARealRocketMan",
+          "posted": "2026-12-11",
+          "quote": "New! NOTAM for Starship Flight 16 The airspace closure starts Dec. 17 and covers contingency reentry areas downrange."
+        }
+      ]
+    },
+    {
+      "id": "c-45b7226beee9",
+      "date": "2026-12-11",
+      "seq": 0,
+      "summary": "Flight 16 is now no earlier than 20 Dec 2026, NASASpaceflight said on 11 Dec, after the Flight 16 Hawaii contingency NOTAM was replaced with one (P6288/26) that starts on 20 Dec. An NSF moderator posted the new date in the Starbase Live chat and the stream ticker moved from NET 16 Dec to NET 20 Dec. SpaceX has not announced the date itself.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "schedule",
+        "flight": "F16",
+        "net": "2026-12-20",
+        "site": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-11",
+          "quote": "Launch is NET 20 now btw"
+        },
+        {
+          "url": "https://x.com/FelixSchlang/status/2131354767951634755",
+          "by": "@FelixSchlang",
+          "posted": "2026-12-11",
+          "quote": "Flight 16 is expected NET December 20th"
+        },
+        {
+          "url": "https://x.com/SpaceNotices/status/2131353491721650363",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-11",
+          "quote": "The Hawaii NOTAM for Starship Flight 16 was replaced and now indicates that the launch has been delayed to NET December 20. This date has not officially been confirmed by SpaceX"
+        }
+      ]
+    },
+    {
+      "id": "c-5fef147ee7e3",
+      "date": "2026-12-10",
+      "seq": 0,
+      "summary": "FAA NOTAM P6201/26, posted on 10 Dec 2026 for the Fukuoka ACC (Japan) region of the western Pacific, reads \"DUE TO AN AEROSPACE FLIGHT ACTIVITY\", surface to unlimited, daily 23:45 to 03:16 UTC from 16 to 23 Dec 2026. Space Notices and other Starship trackers list it as the first Flight 16 NOTAM for the Hawaii contingency reentry area. It was replaced on 11 Dec by P6288/26. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "P6201/26"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Flight2Starship/status/2131039771380404533",
+          "by": "@Flight2Starship",
+          "posted": "2026-12-10",
+          "quote": "A NOTAM for a Hawaii contingency splashdown has been posted for Starship Flight 16!! Launch is still set for December 16th."
+        },
+        {
+          "url": "https://x.com/SpaceNotices/status/2131200131571798452",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-11",
+          "quote": "The first Starship Flight 16 NOTAMs for the Chile and Hawaii contingency reentry areas have been posted. These still allow a launch on December 16"
+        }
+      ]
+    },
+    {
+      "id": "c-78c6d7f3ea4d",
+      "date": "2026-12-09",
+      "seq": 0,
+      "summary": "Flight 16 is identified as Starship Flight 16. The earlier name \"Flight 16 (Starlink 30-1)\" came from FAA ATO / CADENA planning slides of 8 Oct to 5 Nov 2026, when Flight 16 was planned as a possible LC-39A launch in Florida. Flight 16 is now confirmed from Starbase (Boca Chica) by FAA NOTAM A4529/26, issued 8 Dec 2026. An unconfirmed reading of FCC application 2050-EX-ST-2026 names Flight 16 as Starlink G31-3 at Starbase, so the Starlink group for Flight 16 is not confirmed.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "identify",
+        "subject": {
+          "type": "flight",
+          "id": "F16",
+          "name": "Flight 16"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://notams.aim.faa.gov/notamSearch/",
+          "by": "FAA",
+          "posted": "2026-12-08",
+          "quote": "A4529/26 NOTAMN Q)MUFH/QRDXX/IV/BO/W/000/999/2107N07944W999 A)MUFH B)2612162100 C)2612222255 D)2100/2255 DLY E)DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA IN THE AREAS AHA-B2 MUFH"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2108210569862070387",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-08"
+        },
+        {
+          "url": "https://x.com/LunarCitizens/status/2125015073026638209",
+          "by": "@LunarCitizens",
+          "posted": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "c-02926905a77d",
+      "date": "2026-12-08",
+      "seq": 0,
+      "summary": "FAA NOTAM A4529/26 in the Havana FIR (MUFH), issued 8 Dec 2026 at 19:37 UTC: \"DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA\" over the areas AHA-B2 MUFH, MUFH PT 1 and MUFH PT 2, from the surface to unlimited, 16 to 22 Dec 2026, daily 21:00 to 22:55 UTC. The NOTAM text does not name a flight. It is the first NOTAM reported for Starship Flight 16, and its window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A4529/26"
+      },
+      "sources": [
+        {
+          "url": "https://notams.aim.faa.gov/notamSearch/",
+          "by": "FAA",
+          "posted": "2026-12-08",
+          "quote": "A4529/26 NOTAMN Q)MUFH/QRDXX/IV/BO/W/000/999/2107N07944W999 A)MUFH B)2612162100 C)2612222255 D)2100/2255 DLY E)DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA IN THE AREAS AHA-B2 MUFH"
+        },
+        {
+          "url": "https://x.com/SpaceNotices/status/2130393966793171120",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-08",
+          "quote": "The first NOTAM for Starship Flight 16 has been published. It starts on December 16 and covers part of the ascent area downrange from Starbase"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2130408939422380096",
+          "by": "@LabPadre",
+          "posted": "2026-12-08",
+          "quote": "New NOTAM A4529/26"
+        }
+      ]
+    },
+    {
+      "id": "c-6371f869b03d",
+      "date": "2026-12-08",
+      "seq": 0,
+      "summary": "Flight 16 is confirmed for no earlier than 16 Dec 2026 from Starbase (Boca Chica). FAA NOTAM A4529/26 in the Havana FIR, issued 8 Dec 2026, is a \"DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA\" active 16 to 22 Dec 2026, daily 21:00 to 22:55 UTC, so its window starts on 16 Dec. The FAA ATO Space Operations slide in the 3 Dec 2026 CADENA deck also lists SpaceX Starship FLT 16 NET 12/16. The NOTAM names the launch site as Boca Chica but no pad, so whether Flight 16 uses Pad 1 or Pad 2 stays unconfirmed. The daily 21:00 to 22:55 UTC hours are the NOTAM hazard window, not an announced SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "schedule",
+        "flight": "F16",
+        "net": "2026-12-16",
+        "site": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://notams.aim.faa.gov/notamSearch/",
+          "by": "FAA",
+          "posted": "2026-12-08",
+          "quote": "A4529/26 NOTAMN Q)MUFH/QRDXX/IV/BO/W/000/999/2107N07944W999 A)MUFH B)2612162100 C)2612222255 D)2100/2255 DLY E)DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA IN THE AREAS AHA-B2 MUFH"
+        },
+        {
+          "url": "https://compass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=0b72ef19-79ff-4246-9f6d-123e559d59ec",
+          "by": "CADENA",
+          "posted": "2026-12-03",
+          "quote": "SpaceX Starship FLT 16 NET 12/16"
+        }
+      ]
+    },
+    {
+      "id": "c-65146d5e602f",
+      "date": "2026-12-03",
+      "seq": 0,
+      "summary": "FAA ATO Space Operations (AJR-1800) slide in the CADENA Operations Planning Web Conference deck for Thursday, 3 Dec 2026, 1500 UTC, under Upcoming High-Profile Missions, lists SpaceX Starship FLT 16 NET 12/16. That puts Flight 16 back on the list after it was dropped from the 19 and 25 Nov decks, and it replaces the earlier CADENA date of 10 Dec with no earlier than 16 Dec 2026. The slide gives no launch site, no window times and no hazard areas. It is a planning date, not a SpaceX date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notice",
+        "flight": "F16"
+      },
+      "sources": [
+        {
+          "url": "https://compass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=0b72ef19-79ff-4246-9f6d-123e559d59ec",
+          "by": "CADENA",
+          "posted": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "c-5aa4719bd08a",
+      "date": "2026-12-02",
+      "seq": 0,
+      "summary": "LunarCitizens reports that Flight 16 (Starlink G31-3) is targeting 16 Dec 2026. The report rests on a US Coast Guard Local Notice to Mariners (LNM 59524, NAVAREA XII) that lists a Starship reentry area on 16 Dec from 22:17 UTC to 17 Dec 01:44 UTC but names Flight 15 Starlink g31-1 Stage 2, a name SpaceNotices says may be a mistake, as Flight 15 notices for this area also used the wrong name. LunarCitizens also says Flight 16 has FCC communications authorization from 30 Nov 2026 to 25 May 2027. The recorded launch site stays Starbase Pad 2. SpaceX has not announced a date, and NASASpaceflight said on 3 Dec that Flight 16 could slip into early 2027.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "schedule",
+        "flight": "F16",
+        "name": "Flight 16 (Starlink 30-1)",
+        "net": "2026-12-16",
+        "site": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/LunarCitizens/status/2128273848256893255",
+          "by": "@LunarCitizens",
+          "posted": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/SpaceNotices/status/2128267752720974218",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "c-bf948d507de3",
+      "date": "2026-11-25",
+      "seq": 0,
+      "summary": "FAA ATO Space Operations (AJR-1800) slide in the CADENA Operations Planning Web Conference deck for Wednesday, 25 Nov 2026, 1500 UTC, under Upcoming High-Profile Missions, lists only Blue Origin New Glenn 4.1 on JAN 22 and New Glenn 5 on FEB 20. SpX Starship Starlink 30-1 (Flight 16), listed on DEC 10 in the decks from 8 Oct to 5 Nov, is no longer on the list; it was already missing from the 19 Nov deck. The slide gives no reason and no new date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notice",
+        "flight": "F16"
+      },
+      "sources": [
+        {
+          "url": "https://compass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=b92ac2bd-1290-4603-a52f-59fd70f79d3a",
+          "by": "CADENA",
+          "posted": "2026-11-25"
+        },
+        {
+          "url": "https://compass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=f445e3ed-7ec7-4107-a30a-0433604756df",
+          "by": "CADENA",
+          "posted": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "c-67981af5724d",
+      "date": "2026-11-23",
+      "seq": 0,
+      "summary": "Unconfirmed reports now place Flight 16 (Starlink 30-1) at Starbase Pad 2, not LC-39A. LunarCitizens says FCC application 2050-EX-ST-2026 lists Flight 16 (Starlink G31-3) at Starbase, Texas, with a requested authorization from 25 Nov 2026 to 25 May 2027. The 23 Nov FCC STA for Starlink g31-4 (application sequence 156489) also lists that later mission as launching from Starbase, TX, cites 2050-EX-ST-2026, and names Starbase TX Orbital Pad; it does not say Pad 2. NSF wrote on 20 Nov that, with Booster 22 not caught, SpaceX might now fly Flight 16 with Booster 23 and Ship 43 out of Starbase instead of LC-39A, and that Booster 23 is slated to static-fire at Pad 2 once the pad is ready again. On 19 Nov NSF said it would not be surprised if Flight 16 were a repeat of Flight 15 from Starbase, with Flight 17 from LC-39A. TrackingTheSB (22 Nov) says Pad 2 is being prepared for a Booster 23 static fire in early December, while Pad 1 flame-trench work continues. The recorded NET remains 10 Dec 2026 from the 8 Oct CADENA advisory, which had said Flight 16 was potentially LC-39A. Those earlier LC-39A reports stay on record. SpaceX and Elon Musk have not stated Flight 16's pad. The FCC window is not a launch date.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "schedule",
+        "flight": "F16",
+        "name": "Flight 16 (Starlink 30-1)",
+        "net": "2026-12-10",
+        "site": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://apps.fcc.gov/oetcf/els/reports/STA_Print.cfm?mode=initial&application_seq=156489&RequestTimeout=1000",
+          "by": "FCC",
+          "posted": "2026-11-23"
+        },
+        {
+          "url": "https://x.com/LunarCitizens/status/2125015073026638209",
+          "by": "@LunarCitizens",
+          "posted": "2026-11-23"
+        },
+        {
+          "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
+          "by": "NASASpaceflight",
+          "posted": "2026-11-20"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2123460514080530708",
+          "by": "@NASASpaceflight",
+          "posted": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "c-b95baad8d0df",
+      "date": "2026-10-09",
+      "seq": 9,
+      "summary": "Assign Booster 23 as the booster on Flight 16. NSF names B23 with S43 for the first LC-39A Starship flight; on 15 Oct NSF again tied B23 cryo at Massey's to Flight 16.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "assign",
+        "flight": "F16",
+        "vehicle": "B23",
+        "role": "booster"
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
+          "by": "NASASpaceflight",
+          "posted": "2026-10-09"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2110842610827071705",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "id": "c-414aea6fef9f",
+      "date": "2026-10-09",
+      "seq": 8,
+      "summary": "Assign Ship 43 as the ship on Flight 16. NSF names S43 with B23 for the first LC-39A Starship flight (Starlink Group 30-1).",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "assign",
+        "flight": "F16",
+        "vehicle": "S43",
+        "role": "ship"
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
+          "by": "NASASpaceflight",
+          "posted": "2026-10-09"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2110842610827071705",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "id": "c-7dc009ede861",
+      "date": "2026-10-08",
+      "seq": 2,
+      "summary": "CADENA advisory: Flight 15 from Starbase Pad 2 NET 8 Nov 2026; Flight 16 (Starlink 30-1), potentially LC-39A, NET 10 Dec 2026.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "schedule",
+        "flight": "F16",
+        "name": "Flight 16 (Starlink 30-1)",
+        "net": "2026-12-10",
+        "site": "lc39a"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2108210569862070387",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-08"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2108219574776656252",
+          "by": "@LabPadre",
+          "posted": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "c-4d628f34eebd",
+      "date": "2026-12-07",
+      "seq": 0,
+      "summary": "Ship 43 began rolling back from Massey's. It lifted off the static fire stand at about 02:35 UK time on 7 Dec after its six-engine static fire, seen moving live on the NASASpaceflight Starbase stream, then paused short of Highway 4 to wait for the Massey's to Production road delay, which opened at 03:30 UK.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "masseys",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/sparkyinfinity/status/2129769468020875534",
+          "by": "@sparkyinfinity",
+          "posted": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "c-3040ac9e54ec",
+      "date": "2026-12-07",
+      "seq": 0,
+      "summary": "Ship 43 is back at the Production Site. It returned from Massey's at about 06:00 UK time on 7 Dec after completing its static fire campaign, ahead of Flight 16.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2129823209209897348",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/FelixSchlang/status/2129819153074729395",
+          "by": "@FelixSchlang",
+          "posted": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "c-cdb0dbff4b7f",
+      "date": "2026-12-07",
+      "seq": 0,
+      "summary": "Ship 43 rolled from Massey's into Mega Bay 2 at the Production Site after its static fire campaign. Two community sheets list Mega Bay 2 as its current location.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "S43"
+          }
+        ],
+        "from": "masseys",
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://docs.google.com/spreadsheets/d/1i5KDL4Qf-10XTgSDpHcbjpLTg8-4ApXtmJ9ESCwuBXw/edit?gid=1394959447#gid=1394959447",
+          "by": "Starship Production & Operation Timeline",
+          "posted": "2026-12-06"
+        },
+        {
+          "url": "https://docs.google.com/spreadsheets/d/1VzDJ_x9NS20DBttVctND9LgIIaf1zlpXWo2QxWJeJMs/edit?gid=1572403315#gid=1572403315",
+          "by": "Starship Program Super Spreadsheet",
+          "posted": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "c-539c553e88de",
+      "date": "2026-12-05",
+      "seq": 1,
+      "summary": "Ship 43 completed a six-engine static fire at Massey's. All six engines fired for about 60 seconds at 18:14 GMT on 5 Dec, seen live on the NASASpaceflight Starbase stream, the full-duration test ahead of Flight 16. NSF's 16:15 GMT post was the stream title before the test.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "test",
+        "vehicle": "S43",
+        "test": "static-fire",
+        "at": "masseys",
+        "result": "nominal"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2129283095127851485",
+          "by": "@LabPadre",
+          "posted": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2129625872361525345",
+          "by": "@SpaceX",
+          "posted": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "c-d48411d522fe",
+      "date": "2026-12-05",
+      "seq": 0,
+      "summary": "Blobifie says Ship 43 has completed its six-engine static fire at Massey's and has since been detanked, after the 18:14 GMT test.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "masseys",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2129329857956110835",
+          "by": "@Blobifie",
+          "posted": "2026-12-05",
+          "quote": "Ship 43 has completed its 6 engine static fire test and has since been detanked!!"
+        }
+      ]
+    },
+    {
+      "id": "c-be75358cec13",
+      "date": "2026-12-05",
+      "seq": 0,
+      "summary": "SpaceX describes Ship 43's single-engine static fire as demonstrating a deorbit burn, and Elon Musk posted 'Testing Starship deorbit burn' the same night. RGVaerialphotos and Vicki Cocks (crediting LabPadre) put the burn at about 14 seconds.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceX/status/2129052493070123304",
+          "by": "@SpaceX",
+          "posted": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "c-754aa8bae6a7",
+      "date": "2026-12-05",
+      "seq": 0,
+      "summary": "Ship 43 completed a single-engine static fire at Massey's. It fired just after midnight UK time on 5 Dec (about 00:09 GMT), seen live on the NASASpaceflight Starbase stream, its first static fire ahead of Flight 16.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "test",
+        "vehicle": "S43",
+        "test": "static-fire",
+        "at": "masseys"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2129006007086989559",
+          "by": "@LabPadre",
+          "posted": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "c-fbe050971a8f",
+      "date": "2026-12-04",
+      "seq": 0,
+      "summary": "Ship 43 began static fire preparations at Massey's on the evening of 4 Dec (UK time), with venting at the base of the ship and the Massey's tank farm active on the NASASpaceflight Starbase stream, and a NASASpaceflight moderator estimated the firing about two hours away. NASASpaceflight says Ship 43 should complete a single-engine and a six-engine static fire there before rolling back to Mega Bay 2.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "at": "masseys",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-04"
+        },
+        {
+          "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "c-aff5fcef2599",
+      "date": "2026-12-04",
+      "seq": 0,
+      "summary": "Ship 43 is static fire testing at Massey's, NASASpaceflight says in its 21:10 UK update, while Booster 24 begins its journey to KSC.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "c-508e0cf60536",
+      "date": "2026-12-04",
+      "seq": 0,
+      "summary": "Ship 43 entered Highway 4 for Massey's and engine testing ahead of Flight 16. The ship static fire stand moved inside Mega Bay 2 overnight before the roll.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "S43"
+          }
+        ],
+        "to": "masseys"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2128675159540466037",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "c-90eb89923ef1",
+      "date": "2026-12-01",
+      "seq": 0,
+      "summary": "NSF build-timeline analysis (1 Dec) estimates Ship 43, which finished cryogenic proof testing between 21 and 25 Oct, could roll out for engine testing around 11 Dec, based on earlier V3 ships. This is an NSF projection, not a SpaceX date.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "c-276485c66520",
+      "date": "2026-11-26",
+      "seq": 0,
+      "summary": "NSF Starship Update (26 Nov): Ship 43 is receiving engines inside Mega Bay 2 at Starbase as preparations continue for Flights 16 and 17. NSF's video description says Ship 43 is receiving engines; SpaceX has not announced it.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=_XSaGohrCR4",
+          "by": "NASASpaceflight",
+          "posted": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "c-81edd0f571bb",
+      "date": "2026-11-20",
+      "seq": 1,
+      "summary": "NSF (20 Nov): Ship 43 is currently slated to be ready for static fire in mid-December and ready for flight in January. NSF notes that SpaceX can cut time off its past readiness timelines.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
+          "by": "NASASpaceflight",
+          "posted": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "c-64c8de55f440",
+      "date": "2026-11-07",
+      "seq": 0,
+      "summary": "The first Raptor engine on Ship 43 was spotted.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.google.com/spreadsheets/d/1j4Zyb7A4fSNNiQx2J8olJdWB80JhFEHq8S_UaMhiEVI/edit?gid=1279879210#gid=1279879210",
+          "by": "Starship Flight Data",
+          "posted": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "c-a459d50add72",
+      "date": "2026-11-03",
+      "seq": 0,
+      "summary": "FelixSchlang says SpaceX recently lifted Ship 43 to catch height at Pad 2 for catch practice (photo by Jordan Guidry, WAI Media).",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/FelixSchlang/status/2117739841463173509",
+          "by": "@FelixSchlang",
+          "posted": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "id": "c-ce15947922bf",
+      "date": "2026-10-27",
+      "seq": 6,
+      "summary": "Ship 43 left Pad 2 late on 27 Oct (local time) after its chopstick tests, arrived back at the production site and entered Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "S43"
+          }
+        ],
+        "from": "pad2",
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2115281764218442140",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-28"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-28"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2115280953019080989",
+          "by": "@Blobifie",
+          "posted": "2026-10-28"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2115300604247671193",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "c-3a07c5d16bc0",
+      "date": "2026-10-27",
+      "seq": 5,
+      "summary": "Ship 43 was lifted by the Pad 2 chopsticks with the landing rails deployed and moved back and forth, checking the rails and push rods after the previous night's SQD interface tests; Blobifie says this post-catch pusher test went much smoother than with Ship 42.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2115189818741170225",
+          "by": "@VickiCocks15",
+          "posted": "2026-10-27"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2115205843880992791",
+          "by": "@Blobifie",
+          "posted": "2026-10-27"
+        },
+        {
+          "url": "https://x.com/FelixSchlang/status/2115201882050220129",
+          "by": "@FelixSchlang",
+          "posted": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "id": "c-c65eaa010472",
+      "date": "2026-10-27",
+      "seq": 0,
+      "summary": "Blobifie says Ship 43 was moved to the middle of the Pad 2 chopsticks and lifted, a test simulating moving the ship forward after a catch so the stabilizer arms can engage.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2115119326319771766",
+          "by": "@Blobifie",
+          "posted": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "id": "c-eec7f163ae4b",
+      "date": "2026-10-26",
+      "seq": 2,
+      "summary": "At Pad 2 the chopsticks lifted Ship 43 above its transport stand and up to the top of the tower, then lowered it to the height of the ship quick disconnect (SQD) arm, which connected to it: practice for post-catch safing operations.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2114880263264346277",
+          "by": "@Blobifie",
+          "posted": "2026-10-27"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2114900267556872487",
+          "by": "@Blobifie",
+          "posted": "2026-10-27"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2114899432864903527",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-27"
+        },
+        {
+          "url": "https://x.com/FelixSchlang/status/2114915851707027545",
+          "by": "@FelixSchlang",
+          "posted": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "id": "c-0591c6539aff",
+      "date": "2026-10-26",
+      "seq": 1,
+      "summary": "Ship 43 departed the production site and arrived at Pad 2 for chopstick testing.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "S43"
+          }
+        ],
+        "to": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2114951781818245449",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-10-27"
+        },
+        {
+          "url": "https://x.com/VickiCocks15/status/2114839868928860666",
+          "by": "@VickiCocks15",
+          "posted": "2026-10-26"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2114837530180989197",
+          "by": "@Blobifie",
+          "posted": "2026-10-26"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2114804150693429509",
+          "by": "@LabPadre",
+          "posted": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "id": "c-fd74ff2412b0",
+      "date": "2026-10-26",
+      "seq": 0,
+      "summary": "Ship 43 left the production site heading to Pad 2 under a Production to Pad road delay; NASASpaceflight and lewisknaggs42 say it is likely for chopstick catch tests.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2114798577293635905",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-26"
+        },
+        {
+          "url": "https://x.com/lewisknaggs42/status/2114793999970275440",
+          "by": "@lewisknaggs42",
+          "posted": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "id": "c-c6eb3bcc838c",
+      "date": "2026-10-26",
+      "seq": 0,
+      "summary": "Ship 43 was lifted from the cryo stand at Mega Bay 2 as Booster 22 returned, and the cryo stand then rolled back to Sanchez.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2114765698526527535",
+          "by": "@VickiCocks15",
+          "posted": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "id": "c-a78aa194f37e",
+      "date": "2026-10-26",
+      "seq": 0,
+      "summary": "Blobifie says Ship 43 went back onto its transport stand after the Pad 2 SQD connection test, and that the post-flight safing practice went much smoother than the same test with Ship 42.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2115006304863555825",
+          "by": "@Blobifie",
+          "posted": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "id": "c-048623d211ce",
+      "date": "2026-10-25",
+      "seq": 10,
+      "summary": "Ship 43 left Massey's after its cryo proof testing and rolled up Highway 4 back to Mega Bay 2 at the production site overnight (local night of 25 Oct).",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "S43"
+          }
+        ],
+        "from": "masseys",
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2114568166651428965",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-26"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2114565423912108360",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-26"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2114568845654700144",
+          "by": "@Blobifie",
+          "posted": "2026-10-26"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2114609355538714943",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "id": "c-c039a9b72031",
+      "date": "2026-10-23",
+      "seq": 0,
+      "summary": "Blobifie says Ship 43 completed two cryogenic proof tests at Massey's on 23 Oct.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "masseys",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2114022592189493492",
+          "by": "@Blobifie",
+          "posted": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "id": "c-92e826155d19",
+      "date": "2026-10-23",
+      "seq": 0,
+      "summary": "Ship 43 started its first cryogenic proof test at Massey's on the evening of 23 Oct.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "test",
+        "vehicle": "S43",
+        "test": "cryo",
+        "at": "masseys"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2113732225560965198",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-23"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2113741703119253806",
+          "by": "@Blobifie",
+          "posted": "2026-10-23"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2113715340517470305",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-10-23"
+        },
+        {
+          "url": "https://x.com/VickiCocks15/status/2114067133315366920",
+          "by": "@VickiCocks15",
+          "posted": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "id": "c-f40a40a79002",
+      "date": "2026-10-22",
+      "seq": 0,
+      "summary": "VickiCocks15 reports the ship thrust sim stand moved into Mega Bay 2 overnight and Ship 43 was loaded onto it before leaving for Massey's for cryo testing.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2113259751450493003",
+          "by": "@VickiCocks15",
+          "posted": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "id": "c-6c3228dba175",
+      "date": "2026-10-22",
+      "seq": 0,
+      "summary": "VickiCocks15 says it is possible, though impossible to tell, that Ship 43 was proof tested with ambient temperature gas; after farm vents, testing moved to test tank S39.1, where frost was just visible, its 17th test.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2113445158650036418",
+          "by": "@VickiCocks15",
+          "posted": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "c-4edb697fe1fb",
+      "date": "2026-10-22",
+      "seq": 0,
+      "summary": "Ship 43 moved its flaps at Massey's.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "masseys",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2113302224948396525",
+          "by": "@VickiCocks15",
+          "posted": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "id": "c-6acc6d78e0bd",
+      "date": "2026-10-22",
+      "seq": 0,
+      "summary": "Ship 43 was lifted onto the ship cryo stand, rolled out of Mega Bay 2 and set off along Highway 4 to Massey's for cryogenic proof testing.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "S43"
+          }
+        ],
+        "from": "mb2",
+        "to": "masseys"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2113124169768718520",
+          "by": "@Blobifie",
+          "posted": "2026-10-22"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2113127803361378413",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-22"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2113135071335178243",
+          "by": "@Blobifie",
+          "posted": "2026-10-22"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2113136772989456877",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "id": "c-414aea6fef9f",
+      "date": "2026-10-09",
+      "seq": 8,
+      "summary": "Assign Ship 43 as the ship on Flight 16. NSF names S43 with B23 for the first LC-39A Starship flight (Starlink Group 30-1).",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "assign",
+        "flight": "F16",
+        "vehicle": "S43",
+        "role": "ship"
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
+          "by": "NASASpaceflight",
+          "posted": "2026-10-09"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2110842610827071705",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "id": "c-e4ebe3ab392b",
+      "date": "2026-10-09",
+      "seq": 4,
+      "summary": "Ship 43 is inside Mega Bay 2 finishing internals and is still missing its starboard-side aft flap. NSF says it was fully stacked on 15 Sep 2026.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
+          "by": "NASASpaceflight",
+          "posted": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "id": "c-f7dd460317bc",
+      "date": "2026-09-15",
+      "seq": 0,
+      "summary": "Ship 43 stacking completed in Mega Bay 2 with the AX:4 section.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-1d4e36254318",
+      "date": "2026-09-15",
+      "seq": 0,
+      "summary": "Ship 43 AX:4 stacked in Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "stack",
+        "vehicle": "S43",
+        "slot": "AX:4",
+        "at": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-ad71f8cb6981",
+      "date": "2026-09-13",
+      "seq": 0,
+      "summary": "Ship 43 N:17 lifted onto the transfer tube installation stand.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-f04a43150cb9",
+      "date": "2026-09-10",
+      "seq": 0,
+      "summary": "Ship 43 transfer tubes moved into Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "S43",
+            "slot": "transfer-tube"
+          }
+        ],
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-fed002d14e48",
+      "date": "2026-09-04",
+      "seq": 0,
+      "summary": "Ship 43 A3:4 stacked in Mega Bay 2, creating N:17.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "stack",
+        "vehicle": "S43",
+        "slot": "A3:4",
+        "at": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-4834b28ff1ef",
+      "date": "2026-09-04",
+      "seq": 0,
+      "summary": "Ship 43 A3:4 moved into Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "S43",
+            "slot": "A3:4"
+          }
+        ],
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-4bf3267ca226",
+      "date": "2026-09-02",
+      "seq": 0,
+      "summary": "Ship 43 raceways staged on the middle stand in Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-53528f7a45af",
+      "date": "2026-09-01",
+      "seq": 0,
+      "summary": "Ship 43 A2:3 stacked in Mega Bay 2, creating N:13.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "stack",
+        "vehicle": "S43",
+        "slot": "A2:3",
+        "at": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-d0c13a550e16",
+      "date": "2026-09-01",
+      "seq": 0,
+      "summary": "Ship 43 A2:3 moved into Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "S43",
+            "slot": "A2:3"
+          }
+        ],
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-80ff90a0b8c0",
+      "date": "2026-08-28",
+      "seq": 0,
+      "summary": "Ship 43 CX:3 stacked in Mega Bay 2, creating N:10.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "stack",
+        "vehicle": "S43",
+        "slot": "CX:3",
+        "at": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-f48c33c482c3",
+      "date": "2026-08-20",
+      "seq": 0,
+      "summary": "Ship 43 FX:4 stacked in Mega Bay 2, creating N:7.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "stack",
+        "vehicle": "S43",
+        "slot": "FX:4",
+        "at": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-ae9b8b7c43d2",
+      "date": "2026-08-19",
+      "seq": 0,
+      "summary": "Ship 43 N:3 moved into Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "S43",
+            "slot": "N:3"
+          }
+        ],
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-00ef719f98b3",
+      "date": "2026-08-19",
+      "seq": 0,
+      "summary": "Ship 43 FX:4 moved into Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "S43",
+            "slot": "FX:4"
+          }
+        ],
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-11b50d62161f",
+      "date": "2026-08-18",
+      "seq": 0,
+      "summary": "Ship 43 N:3 moved from Starfactory to the ring yard.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "ringyard",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-ec50818c2c3c",
+      "date": "2026-08-18",
+      "seq": 0,
+      "summary": "Ship 43 PEZ moved into Mega Bay 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "S43",
+            "slot": "PEZ"
+          }
+        ],
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-7cc267e5f82a",
+      "date": "2026-07-14",
+      "seq": 0,
+      "summary": "Ship 43 nosecone stacked on the payload bay, creating N:3.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-65bcd5b3d871",
+      "date": "2025-07-14",
+      "seq": 0,
+      "summary": "Ship 43 NCM stacked on NCB.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-684e6c6ff9be",
+      "date": "2025-06-19",
+      "seq": 0,
+      "summary": "Ship 43 nosecone main section observed in Starfactory.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "sfc",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-spacex.fandom.com/wiki/Ship_43_(S43)",
+          "by": "Starship SpaceX Wiki",
+          "posted": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "c-e5ee3b945a4c",
+      "date": "2026-12-12",
+      "seq": 0,
+      "summary": "After Booster 23's static fire, the City of Starbase listed two road delays: Pad to Production on 12 Dec from 8:30 a.m. to 12:30 p.m. CT (14:30 to 18:30 UK), then Production to Massey's from 11:59 p.m. CT on 12 Dec to 4:00 a.m. CT on 13 Dec, first reported by @TrackingTheSB. The city notice names no vehicle; a community account says B23 will roll back to the production site for final prelaunch work.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2131585145987600419",
+          "by": "@TrackingTheSB",
+          "posted": "2026-12-12",
+          "quote": "Following Booster 23's static fire, a road delay was posted for tomorrow morning."
+        },
+        {
+          "url": "https://www.starbase.texas.gov/beach-road-access",
+          "by": "City of Starbase",
+          "posted": "2026-12-12",
+          "quote": "Description: Pad to Production Date: December 12 8:30 AM to December 12 12:30 PM"
+        }
+      ]
+    },
+    {
+      "id": "c-b4cf9b2fdc66",
+      "date": "2026-12-11",
+      "seq": 0,
+      "summary": "Starbase Pad 2's deluge system was tested at about 04:22 UK on 11 Dec with Booster 23 on the launch mount, setting up the booster's static fire as early as 11 Dec. NASASpaceflight said the Pad 2 deluge system is back in action after the test, seen on its Starbase Live stream.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-11",
+          "quote": "The Pad 2 Deluge System is back in action, which sets the stage for the Static Fire test of Booster 23 as early as Friday."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-11",
+          "quote": "10:22 PM CST Deluge Test"
+        }
+      ]
+    },
+    {
+      "id": "c-590c0b7f519f",
+      "date": "2026-12-11",
+      "seq": 0,
+      "summary": "Booster 23 fired all 33 engines in a full duration static fire on Starbase Pad 2 at about 21:25 UK on 11 Dec (3:25 p.m. CT), ahead of Flight 16. NASASpaceflight showed the test live on its Booster 23 static fire stream, and the booster was still on the Pad 2 launch mount as the cloud cleared.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "test",
+        "vehicle": "B23",
+        "test": "static-fire",
+        "at": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2131500974233534973",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-11",
+          "quote": "STATIC FIRE! Booster 23 fires up ahead of Starship Flight 16 from Starbase Pad 2."
+        },
+        {
+          "url": "https://www.youtube.com/live/eTd0sdXRFqQ",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-11",
+          "quote": "SpaceX Conducts Static Fire of Booster 23"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-11"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2131504986152742950",
+          "by": "@LabPadre",
+          "posted": "2026-12-11",
+          "quote": "Booster 23 has conducted a static fire at Pad-2 ahead of Flight 16"
+        }
+      ]
+    },
+    {
+      "id": "c-7531a034550f",
+      "date": "2026-12-10",
+      "seq": 0,
+      "summary": "Booster 23's static fire at Starbase Pad 2 did not go ahead on 10 Dec, after the City of Starbase dropped that day's beach and Highway 4 closure and kept only 11 Dec, 6:00 a.m. to 6:00 p.m. CT (12:00 to midnight UK). A NASASpaceflight host said in the Starbase Live chat that the test was delayed, and the booster was still on the Pad 2 launch mount at about 16:00 UK on 10 Dec.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-10",
+          "quote": "Raptorside back on for 2pm Central due to SF delay"
+        },
+        {
+          "url": "https://www.starbase.texas.gov/beach-road-access",
+          "by": "City of Starbase",
+          "posted": "2026-12-10",
+          "quote": "Beach Closure Dec. 11 6:00 AM to Dec. 11 6:00 PM"
+        }
+      ]
+    },
+    {
+      "id": "c-e03c373d51fe",
+      "date": "2026-12-09",
+      "seq": 0,
+      "summary": "Booster 23 was lifted onto the orbital launch mount at Starbase Pad 2 on 9 Dec, on the third attempt after two lifts were stood down that morning. The NASASpaceflight Starbase Live stream showed the booster in the air above the mount at about 12:11 UK and seated on the mount by about 12:26 UK, ahead of its static fire before Flight 16.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-09",
+          "quote": "clamps"
+        },
+        {
+          "url": "https://x.com/Raptor_54321/status/2130640893585821979",
+          "by": "@Raptor_54321",
+          "posted": "2026-12-09",
+          "quote": "Finally, B23 has been lifted onto the mount for a SF tomorrow."
+        },
+        {
+          "url": "https://x.com/_Testflight_/status/2130648174092279923",
+          "by": "@_Testflight_",
+          "posted": "2026-12-09",
+          "quote": "Teams have lifted Booster 23 onto the Pad-B Orbital Launch Mount!!!"
+        }
+      ]
+    },
+    {
+      "id": "c-72c7a090e8ce",
+      "date": "2026-12-09",
+      "seq": 0,
+      "summary": "Booster 23 lift operations began at Starbase Pad 2 at about 09:00 UK on 9 Dec, ahead of its static fire, the final test before Flight 16. A NASASpaceflight moderator said lift ops were starting and the stabilizers were going in, with the booster not yet on the launch mount. It had arrived at the pad at about 07:20 UK after its overnight roll from the ring yard down Highway 4.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-09",
+          "quote": "lift ops starting, stabilizers going in"
+        },
+        {
+          "url": "https://x.com/BMBuildersMARS/status/2130563195924566127",
+          "by": "@BMBuildersMARS",
+          "posted": "2026-12-09",
+          "quote": "Booster 23 arrives at the pad!"
+        },
+        {
+          "url": "https://x.com/BMBuildersMARS/status/2130570853503119472",
+          "by": "@BMBuildersMARS",
+          "posted": "2026-12-09",
+          "quote": "Booster 23 at Pad 2 Waiting for chopsticks!"
+        },
+        {
+          "url": "https://x.com/DavidJDPhotos/status/2130561603481530795",
+          "by": "@DavidJDPhotos",
+          "posted": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "c-019ea2c8ebb4",
+      "date": "2026-12-09",
+      "seq": 0,
+      "summary": "After Booster 23 was set on the Pad 2 launch mount on 9 Dec, the chopsticks released the booster, the SQD arm was reset and the booster's grid fins were moved in a short wiggle test, VickiCocks15 reported at about 20:08 UK.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2130756469276524867",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-09",
+          "quote": "The Chopsticks have released Booster 23, the SQD arm has reset and we've had a cute little wiggle test from the gridfins."
+        }
+      ]
+    },
+    {
+      "id": "c-94a183fd4836",
+      "date": "2026-12-09",
+      "seq": 0,
+      "summary": "Booster 23 left the ring yard at Starbase at about 05:59 UK on 9 Dec and rolled to Starbase Pad 2. RGVaerialphotos reported it had moved out of the ring yard, and Felix Schlang and TrackingTheSB reported it on its way to the launch site. CeaserG33 said it was rolling out to Pad 2 ahead of its static fire. By about 07:20 UK, BMBuildersMARS posted a photo of Booster 23 beside the launch tower and said it had arrived at the pad, then at 07:50 UK said it was at Pad 2 waiting for the chopsticks.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "ringyard",
+        "to": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-09",
+          "quote": "Booster 23 has moved out of the ringyard."
+        },
+        {
+          "url": "https://x.com/FelixSchlang/status/2130548156655898753",
+          "by": "@FelixSchlang",
+          "posted": "2026-12-09",
+          "quote": "Superheavy Booster 23 making its way down to the launch site for static fire testing."
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2130549786864648648",
+          "by": "@TrackingTheSB",
+          "posted": "2026-12-09",
+          "quote": "Booster 23 is on its way to the Launch Site"
+        },
+        {
+          "url": "https://x.com/CeaserG33/status/2130559258102243717",
+          "by": "@CeaserG33",
+          "posted": "2026-12-09",
+          "quote": "Booster 23 is rolling out to Pad 2 ahead of its static fire."
+        }
+      ]
+    },
+    {
+      "id": "c-97d91375aca5",
+      "date": "2026-12-08",
+      "seq": 0,
+      "summary": "Booster 23 began rolling out of Mega Bay 1 at Starbase at about 09:00 UK on 8 Dec, a second attempt after it briefly came out and went back inside earlier that morning. A NASASpaceflight moderator called it take 2 of the B23 rollout, with the booster at the open bay door on the Starbase Live stream. A road delay from Production to Pad 1 is listed for later today, but the destination is not yet confirmed.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb1",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-08",
+          "quote": "take 2 of rollout of b23"
+        },
+        {
+          "url": "https://x.com/5thv3superheavy/status/2130184559585382505",
+          "by": "@5thv3superheavy",
+          "posted": "2026-12-08",
+          "quote": "Booster 23 is waiting in Mega Bay 1 right now for rollout to launch site ahead of its static fire for Flight 16."
+        }
+      ]
+    },
+    {
+      "id": "c-380558cea5c7",
+      "date": "2026-12-08",
+      "seq": 0,
+      "summary": "Booster 23's move from the ring yard to the pad at Starbase slipped by 12 hours, to a road delay window from 23:59 on 8 Dec to 04:00 on 9 Dec Starbase time (05:59 to 10:00 UK on 9 Dec). A NASASpaceflight moderator said the rollout is now at midnight, and the City of Starbase road delay from Production to the pad was changed to match the new window. The booster was still parked at the ring yard at about 15:00 UK on 8 Dec.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "ringyard",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-08",
+          "quote": "rollout now at midnight"
+        },
+        {
+          "url": "https://x.com/StarbaseInfos/status/2130308946523046243",
+          "by": "@StarbaseInfos",
+          "posted": "2026-12-08",
+          "quote": "UPDATED · Starbase road delay Production to Pad 🕒 Dec 8, 11:59 PM → Dec 9, 4:00 AM CT"
+        },
+        {
+          "url": "https://x.com/FronteraSpacial/status/2130311906888229031",
+          "by": "@FronteraSpacial",
+          "posted": "2026-12-08",
+          "quote": "Se ha modificado el comienzo del cierre intermitente para llevar a Booster 23 al Pad 2, ahora con una ventana desde las 23:59 hasta las 04:00 hora local de Starbase"
+        }
+      ]
+    },
+    {
+      "id": "c-14df5aa5f9e5",
+      "date": "2026-12-08",
+      "seq": 0,
+      "summary": "Booster 23 is parked at the ring yard at Starbase as of about 11:00 UK on 8 Dec, after leaving Mega Bay 1 that morning. A NASASpaceflight moderator said it is at the ring yard with the move to the pad held until noon Starbase time (18:00 UK), when a road closure from Production to the launch site opens. The moderator added that there is no set timescale for replacing the Apex deluge system, and the booster will be ready to go after that work.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "ringyard",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-08",
+          "quote": "at ringyard, delay to pad at noon"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-08",
+          "quote": "we can spot a Booster Transport Ringwall that Booster 23 was placed atop just a few hours ago."
+        },
+        {
+          "url": "https://x.com/FronteraSpacial/status/2130246123671457897",
+          "by": "@FronteraSpacial",
+          "posted": "2026-12-08",
+          "quote": "Nuevo cierre de carretera intermitente desde el sitio de producción hasta el complejo de lanzamiento, con una ventana desde las 12:00 hasta las 16:00 hora local de Starbase."
+        }
+      ]
+    },
+    {
+      "id": "c-a348ea467600",
+      "date": "2026-12-08",
+      "seq": 0,
+      "summary": "Booster 23 was parked at the ring yard at Starbase as of about 11:00 UK on 8 Dec, after leaving Mega Bay 1 that morning.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "mb1",
+        "to": "ringyard"
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-08",
+          "quote": "at ringyard, delay to pad at noon"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-08",
+          "quote": "we can spot a Booster Transport Ringwall that Booster 23 was placed atop just a few hours ago."
+        }
+      ]
+    },
+    {
+      "id": "c-c8c47b76127c",
+      "date": "2026-11-22",
+      "seq": 0,
+      "summary": "TrackingTheSB weekly (22 Nov): at Pad 2, after Ship 42 was safed, lowered and rolled back, the dancefloor was lowered into the OLM as teams move into preparing the pad for Booster 23. A Booster 23 rollout and static fire is expected in early December, not during Thanksgiving week. Depending on Ship 43's own static fire and pre-flight preparations, there could be a fifth Starship flight before the year is out. Pad 1 flame-trench construction continues. Ship 44 and Booster 24, described as the Flight 17 pair, rolled to Massey's for cryo-proof testing, with Flight 17 said to be likely in Q1 2027.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2124608505844035918",
+          "by": "@TrackingTheSB",
+          "posted": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "c-7d2c84d6bde9",
+      "date": "2026-10-30",
+      "seq": 0,
+      "summary": "Booster 23 entered the post-proof and Raptor integration phase.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-24cbe042af21",
+      "date": "2026-10-30",
+      "seq": 0,
+      "summary": "Booster 23 left Massey's early on 30 Oct (local time), drove back along Highway 4 and returned to Mega Bay 1 at the production site.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "masseys",
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/LabPadre/status/2116093506200453375",
+          "by": "@LabPadre",
+          "posted": "2026-10-30"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2116033100098752617",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-30"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2116057236825166183",
+          "by": "@Blobifie",
+          "posted": "2026-10-30"
+        },
+        {
+          "url": "https://x.com/RoughRidersShow/status/2116025612858994721",
+          "by": "@RoughRidersShow",
+          "posted": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "id": "c-685cdff9903b",
+      "date": "2026-10-28",
+      "seq": 0,
+      "summary": "Booster 23 returned to Massey's for another visit.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-0965be309f20",
+      "date": "2026-10-28",
+      "seq": 0,
+      "summary": "FelixSchlang says Booster 23 is expected to begin a second round of cryogenic testing at Massey's, where it sat alongside Ship 42.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "masseys",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/FelixSchlang/status/2115531954124665246",
+          "by": "@FelixSchlang",
+          "posted": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "c-95ba597c2974",
+      "date": "2026-10-28",
+      "seq": 0,
+      "summary": "Booster 23 was placed on the cryogenic proof stand at Mega Bay 1 and then left the production site for Massey's again early on 28 Oct (local time) for cryo testing.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "mb1",
+        "to": "masseys"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-28"
+        },
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-10-28"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2115307440803594436",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-28"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "c-b6b863aa22bc",
+      "date": "2026-10-27",
+      "seq": 1,
+      "summary": "Booster 23 rolled to Massey's test site.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.google.com/spreadsheets/d/1VzDJ_x9NS20DBttVctND9LgIIaf1zlpXWo2QxWJeJMs/edit?gid=1135563969#gid=1135563969",
+          "by": "Starship Program Super Spreadsheet",
+          "posted": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "c-3612693e099b",
+      "date": "2026-10-27",
+      "seq": 0,
+      "summary": "Booster 23 was hoisted onto the thrust simulator for a second visit.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-59ce046b7e06",
+      "date": "2026-10-18",
+      "seq": 0,
+      "summary": "TrackingTheSB weekly: Booster 23 completed only one cryogenic proof test at Massey's before rolling back to the production site. Every previous booster apart from BN3 in 2021 did at least two; the cause of the early end is not known.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2111910187972096488",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "id": "c-386222a51fc6",
+      "date": "2026-10-18",
+      "seq": 0,
+      "summary": "NSF (18 Oct): Booster 23's cryo testing at Massey's concluded over the weekend with a Sunday morning trip back to Mega Bay 1 for engine installation.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb1",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
+          "by": "NASASpaceflight",
+          "posted": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "id": "c-1c97cb812751",
+      "date": "2026-10-18",
+      "seq": 0,
+      "summary": "Booster 23 left Massey's after completing cryogenic proof testing and is headed back to the production site on Highway 4.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "masseys",
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/RoughRidersShow/status/2111682826219233549",
+          "by": "@RoughRidersShow",
+          "posted": "2026-10-18"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-18"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2111694394042785883",
+          "by": "@Blobifie",
+          "posted": "2026-10-18"
+        },
+        {
+          "url": "https://x.com/VickiCocks15/status/2111755501252030842",
+          "by": "@VickiCocks15",
+          "posted": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "id": "c-c56b7e52507a",
+      "date": "2026-10-16",
+      "seq": 0,
+      "summary": "Booster 23 entered the post-proof and Raptor integration phase.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-07048f4196b6",
+      "date": "2026-10-15",
+      "seq": 4,
+      "summary": "Aerial view shows Booster 23 at Massey's.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "masseys",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2110773312800391550",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "id": "c-1bef3acffd6a",
+      "date": "2026-10-15",
+      "seq": 0,
+      "summary": "Booster 23 underwent its first cryogenic proof test at Massey's.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "test",
+        "vehicle": "B23",
+        "test": "cryo",
+        "at": "masseys"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2110838763832430884",
+          "by": "@Blobifie",
+          "posted": "2026-10-15"
+        },
+        {
+          "url": "https://x.com/FelixSchlang/status/2110838988814655689",
+          "by": "@FelixSchlang",
+          "posted": "2026-10-15"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2110842610827071705",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-15"
+        },
+        {
+          "url": "https://x.com/StarshipGazer/status/2110889490336350574",
+          "by": "@StarshipGazer",
+          "posted": "2026-10-16"
+        }
+      ]
+    },
+    {
+      "id": "c-f94fafd5c8c6",
+      "date": "2026-10-13",
+      "seq": 0,
+      "summary": "Booster 23 entered the proof campaign phase.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-2d6f81b4f7d1",
+      "date": "2026-10-13",
+      "seq": 0,
+      "summary": "Booster 23 rolled from the production site to Massey's for its initial cryo proof testing.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "mb1",
+        "to": "masseys"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/CeaserG33/status/2109880003974324526",
+          "by": "@CeaserG33",
+          "posted": "2026-10-13"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2109873448583573703",
+          "by": "@TrackingTheSB",
+          "posted": "2026-10-13"
+        },
+        {
+          "url": "https://x.com/StarshipGazer/status/2109929503925625050",
+          "by": "@StarshipGazer",
+          "posted": "2026-10-13"
+        }
+      ]
+    },
+    {
+      "id": "c-6035f45c4d1d",
+      "date": "2026-10-12",
+      "seq": 1,
+      "summary": "Booster 23 lifted onto the booster cryo / thrust sim stand.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "lift",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2109745968048668966",
+          "by": "@Blobifie",
+          "posted": "2026-10-12"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2109774440041259378",
+          "by": "@LabPadre",
+          "posted": "2026-10-12"
+        }
+      ]
+    },
+    {
+      "id": "c-b95baad8d0df",
+      "date": "2026-10-09",
+      "seq": 9,
+      "summary": "Assign Booster 23 as the booster on Flight 16. NSF names B23 with S43 for the first LC-39A Starship flight; on 15 Oct NSF again tied B23 cryo at Massey's to Flight 16.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "assign",
+        "flight": "F16",
+        "vehicle": "B23",
+        "role": "booster"
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
+          "by": "NASASpaceflight",
+          "posted": "2026-10-09"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2110842610827071705",
+          "by": "@NASASpaceflight",
+          "posted": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "id": "c-e0e8f357e151",
+      "date": "2026-09-25",
+      "seq": 1,
+      "summary": "Booster 23 was fully stacked.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.google.com/spreadsheets/d/1VzDJ_x9NS20DBttVctND9LgIIaf1zlpXWo2QxWJeJMs/edit?gid=1135563969#gid=1135563969",
+          "by": "Starship Program Super Spreadsheet",
+          "posted": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "c-722494cd2662",
+      "date": "2026-09-25",
+      "seq": 0,
+      "summary": "Booster 23 CH4 tank stack was stacked on top of its aft section, completing major construction; outfitting comes next, ahead of cryo proof.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2104300045738922168",
+          "by": "@TrackingTheSB",
+          "posted": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "id": "c-0bf09aa2d22b",
+      "date": "2026-09-25",
+      "seq": 0,
+      "summary": "Booster 23 entered the pre-test outfitting phase.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-298cd3aa0b22",
+      "date": "2026-09-21",
+      "seq": 0,
+      "summary": "Booster 23 received its F3:4 section, completing the liquid methane tank section. The post does not name the bay.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "slot",
+          "vehicle": "B23",
+          "slot": "F3:4"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2104300045738922168",
+          "by": "@TrackingTheSB",
+          "posted": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "id": "c-1e7439a3d265",
+      "date": "2026-09-21",
+      "seq": 0,
+      "summary": "Booster 23 F3:4 moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "F3:4"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-95b9e3ec757d",
+      "date": "2026-09-20",
+      "seq": 0,
+      "summary": "Reported 20 Sep 2026: Booster 23 received its integrated hot stage ring and forward dome section, the second step in stacking its CH4 tank after F2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2101763329966428218",
+          "by": "@TrackingTheSB",
+          "posted": "2026-09-20"
+        }
+      ]
+    },
+    {
+      "id": "c-d881bb1af15c",
+      "date": "2026-09-18",
+      "seq": 0,
+      "summary": "Booster 23 FX:3 moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "FX:3"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-178f6a205eef",
+      "date": "2026-09-10",
+      "seq": 0,
+      "summary": "Booster 23 AX:2 was stacked in Mega Bay 1, creating A:25.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "stack",
+        "vehicle": "B23",
+        "slot": "AX:2",
+        "at": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-6c712e92b0ff",
+      "date": "2026-09-09",
+      "seq": 0,
+      "summary": "Booster 23 F2:4 section rolled into Mega Bay 1, the start of its CH4 tank.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "F2:4"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2099226670553243770",
+          "by": "@TrackingTheSB",
+          "posted": "2026-09-13"
+        }
+      ]
+    },
+    {
+      "id": "c-7b6c1750d46c",
+      "date": "2026-09-08",
+      "seq": 0,
+      "summary": "Booster 23's LOX landing tank arrived inside Mega Bay 1 on 8 September; installation took place during 8 to 9 September 2026.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb1",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-cf88d6f1d4ac",
+      "date": "2026-09-08",
+      "seq": 0,
+      "summary": "Booster 23 AX:2 section rolled across from Starfactory into Mega Bay 1, before its landing tank had been seen.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "AX:2"
+          }
+        ],
+        "from": "sfc",
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2099226670553243770",
+          "by": "@TrackingTheSB",
+          "posted": "2026-09-13"
+        }
+      ]
+    },
+    {
+      "id": "c-5bfeab2f8506",
+      "date": "2026-09-01",
+      "seq": 0,
+      "summary": "Booster 23's transfer tube was installed.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-44d95a5a9cb5",
+      "date": "2026-08-31",
+      "seq": 0,
+      "summary": "Booster 23's transfer tube arrived inside Mega Bay 1 and was raised to an upright position.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb1",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-dbe8b5fdbe19",
+      "date": "2026-08-27",
+      "seq": 0,
+      "summary": "Booster 23 A6:4 moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "A6:4"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-7a4a200146bd",
+      "date": "2026-08-27",
+      "seq": 0,
+      "summary": "Booster 23 CH4 landing tank moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "CH4-landing-tank"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-41601a3c6e87",
+      "date": "2026-08-25",
+      "seq": 0,
+      "summary": "Booster 23 A5:4 was stacked in Mega Bay 1, creating M:19.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "stack",
+        "vehicle": "B23",
+        "slot": "A5:4",
+        "at": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-07b4ca99d53d",
+      "date": "2026-08-25",
+      "seq": 0,
+      "summary": "Booster 23 A5:4 moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "A5:4"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-ee28b5594065",
+      "date": "2026-08-21",
+      "seq": 0,
+      "summary": "Booster 23 A4:4 moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "A4:4"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-0dc074f8db37",
+      "date": "2026-08-19",
+      "seq": 0,
+      "summary": "Booster 23 A3:4 moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "A3:4"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-679b9063740f",
+      "date": "2026-08-14",
+      "seq": 1,
+      "summary": "Stacking of Booster 23 started.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.google.com/spreadsheets/d/1VzDJ_x9NS20DBttVctND9LgIIaf1zlpXWo2QxWJeJMs/edit?gid=1135563969#gid=1135563969",
+          "by": "Starship Program Super Spreadsheet",
+          "posted": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "c-151ce794b2e7",
+      "date": "2026-08-14",
+      "seq": 0,
+      "summary": "Booster 23 entered the stacking phase.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-cb95df7fc54b",
+      "date": "2026-08-14",
+      "seq": 0,
+      "summary": "Booster 23 A2:4 moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "A2:4"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "c-025a59e67e26",
+      "date": "2026-08-14",
+      "seq": 0,
+      "summary": "Booster 23 CX:3 moved into Mega Bay 1.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "CX:3"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "2131585145987600419",
+      "name": "StarshipTracking",
+      "handle": "TrackingTheSB",
+      "avatar": "https://pbs.twimg.com/profile_images/2122552796767555584/PBxiOqGV_normal.jpg",
+      "createdAt": "2026-12-12T03:01:16.000Z",
+      "text": "Following Booster 23's static fire, a road delay was posted for tomorrow morning. Additionally, a road delay was posted from Production to Masseys.",
+      "href": "https://x.com/TrackingTheSB/status/2131585145987600419"
+    },
+    {
+      "id": "2131500974233534973",
+      "name": "NSF - NASASpaceflight.com",
+      "handle": "NASASpaceflight",
+      "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg",
+      "createdAt": "2026-12-11T21:26:48.000Z",
+      "text": "STATIC FIRE! Booster 23 fires up ahead of Starship Flight 16 from Starbase Pad 2.",
+      "href": "https://x.com/NASASpaceflight/status/2131500974233534973"
+    },
+    {
+      "id": "2131354767951634755",
+      "name": "What about it!?",
+      "handle": "FelixSchlang",
+      "avatar": "https://pbs.twimg.com/profile_images/1867231716043018240/0c-Gkdj6_normal.jpg",
+      "createdAt": "2026-12-11T11:45:49.000Z",
+      "text": "Booster 23 is preparing for a static fire test. Beach closure starts at 6AM and runs until 6PM. Flight 16 is expected NET December 20th",
+      "href": "https://x.com/FelixSchlang/status/2131354767951634755"
+    },
+    {
+      "id": "2129625872361525345",
+      "name": "SpaceX",
+      "handle": "SpaceX",
+      "avatar": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_normal.jpg",
+      "createdAt": "2026-12-06T17:15:49.000Z",
+      "text": "Full duration six-engine static fire with Starship 43",
+      "href": "https://x.com/SpaceX/status/2129625872361525345"
+    }
+  ]
+}
