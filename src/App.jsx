@@ -1,15 +1,31 @@
-import { useEffect, useMemo, useState } from "react";
-import { assess, daysUntil, formatWhen, planSummary } from "./model.js";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { flight17 } from "./flight17.js";
+import { assess, formatWhen, planSummary } from "./model.js";
 import snapshot from "./snapshot.json";
+
+const LABELS = {
+  "ship-cryo": "Ship proof test",
+  "booster-cryo": "Booster proof test",
+  "ship-fires": "Ship static fire",
+  "booster-fire": "Booster static fire",
+  target: "Earliest date",
+  "booster-off-pad": "Booster leaves pad",
+  "ship-to-pad": "Ship rolls to pad",
+  stack: "Stack the ship",
+  window: "Launch time posted",
+  authorization: "FAA licence",
+  liftoff: "Liftoff",
+};
 
 export default function App() {
   const [data, setData] = useState(snapshot);
   const [busy, setBusy] = useState(false);
   const [offline, setOffline] = useState(false);
+  const [page, setPage] = useState(0);
   const [open, setOpen] = useState(null);
+  const gesture = useRef(null);
   const report = useMemo(() => assess(data.claims), [data]);
-  const burn = report.counts.done / report.counts.total;
-  const steps = planSummary(report.items, report.flight.target);
+  const current = page === 0 ? flight16View(report) : flight17View();
 
   async function refresh() {
     setBusy(true);
@@ -31,58 +47,98 @@ export default function App() {
     refresh();
   }, []);
 
+  function go(next) {
+    setPage(next);
+    setOpen(null);
+  }
+
+  function onPointerDown(event) {
+    if (event.pointerType === "mouse" && event.button !== 0) return;
+    gesture.current = { x: event.clientX, y: event.clientY, id: event.pointerId };
+  }
+
+  function onPointerUp(event) {
+    const start = gesture.current;
+    gesture.current = null;
+    if (!start || start.id !== event.pointerId) return;
+    const dx = event.clientX - start.x;
+    const dy = event.clientY - start.y;
+    if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy)) return;
+    go(dx > 0 ? 1 : 0);
+  }
+
   return (
     <main>
       <header>
-        <p>Next flight</p>
+        <p>{current.name}</p>
         <button type="button" onClick={refresh} disabled={busy} aria-busy={busy}>
           {busy ? "Checking" : offline ? "Offline" : "Refresh"}
         </button>
       </header>
+      <div className="pager" role="tablist" aria-label="Flights">
+        <button type="button" role="tab" aria-selected={page === 0} onClick={() => go(0)}>Flight 16</button>
+        <button type="button" role="tab" aria-selected={page === 1} onClick={() => go(1)}>Flight 17</button>
+      </div>
 
-      <article className="rocket" style={{ "--burn": burn }}>
+      <div className="deck" onPointerDown={onPointerDown} onPointerUp={onPointerUp} onPointerCancel={() => { gesture.current = null; }}>
+        <div className="reel" style={{ transform: `translateX(-${page * 100}%)` }}>
+          <FlightSlide view={flight16View(report)} active={page === 0} open={open} onToggle={setOpen} />
+          <FlightSlide view={flight17View()} active={page === 1} open={open} onToggle={setOpen} />
+        </div>
+      </div>
+    </main>
+  );
+}
+
+function FlightSlide({ view, active, open, onToggle }) {
+  return (
+    <section className="slide" aria-label={view.name} aria-hidden={!active} inert={!active || undefined}>
+      <article className="rocket" style={{ "--burn": view.burn }}>
         <div className="nose">
           <p className="kicker">Starship</p>
-          <h1>Flight 16</h1>
-          <p className="place">{report.flight.site}</p>
+          <h1>{view.name}</h1>
+          <p className="place">{view.site}</p>
         </div>
         <a className="window" href="https://www.flickr.com/photos/spacex/52822624215/" target="_blank" rel="noreferrer">
           <img src="/starbase.jpg" alt="SpaceX photograph of a stacked Starship at Starbase." />
         </a>
         <div className="hull">
-          <p className="target">{shortTarget(report)}</p>
-          <p className="vehicles">{report.flight.vehicles.ship.name} · {report.flight.vehicles.booster.name}</p>
-          <h2 id="path-title">Path <span>{report.counts.done}/{report.counts.total}</span></h2>
-          <ol className="timeline" aria-labelledby="path-title">
-            {steps.map((item) => {
+          <p className="target">{view.headline}</p>
+          <p className="vehicles">{view.vehicles}</p>
+          <h2 id={`${view.id}-path`}>Checkpoints <span>{view.done}/{view.total}</span></h2>
+          <ol className="timeline" aria-labelledby={`${view.id}-path`}>
+            {view.steps.map((item) => {
+              const key = `${view.id}:${item.id}`;
               return (
-                <li key={item.id} className={item.status}>
-                  <button
-                    type="button"
-                    aria-expanded={open === item.id}
-                    aria-current={item.status === "underway" ? "step" : undefined}
-                    onClick={() => setOpen(open === item.id ? null : item.id)}
-                  >
-                    <time dateTime={item.when || undefined} className={item.predicted ? "predicted" : undefined}>{item.when ? `${item.predicted ? "~" : ""}${formatWhen(item.when)}` : ""}</time>
-                    <span className="dot" aria-hidden="true" />
-                    <strong>{labelFor(item.id)}</strong>
-                    {item.status === "underway" && <em>Now</em>}
-                  </button>
-                  {open === item.id && (
-                    <div className="evidence">
-                      {item.evidence.length === 0 && <p>Not yet.</p>}
-                      {item.evidence.map((entry) => (
-                        <article key={`${entry.href}-${entry.when}`}>
-                          <blockquote>{entry.quote}</blockquote>
-                          <p>
-                            {entry.label} · {formatWhen(entry.when)}
-                            {entry.href && <> · <a href={entry.href} target="_blank" rel="noreferrer">{entry.href.includes("x.com") || entry.href.includes("twitter.com") ? "View on X" : "View source"}</a></>}
-                          </p>
-                        </article>
-                      ))}
-                    </div>
-                  )}
-                </li>
+              <li key={item.id} className={item.status}>
+                <button
+                  type="button"
+                  aria-expanded={open === key}
+                  aria-current={item.status === "underway" ? "step" : undefined}
+                  onClick={() => onToggle(open === key ? null : key)}
+                >
+                  <time dateTime={item.when || undefined} className={item.predicted ? "predicted" : undefined}>
+                    {item.when ? `${item.predicted ? "~" : ""}${formatWhen(item.when)}` : ""}
+                  </time>
+                  <span className="dot" aria-hidden="true" />
+                  <strong>{item.label}</strong>
+                  {item.status === "underway" && <em>Now</em>}
+                </button>
+                {open === key && (
+                  <div className="evidence">
+                    {item.evidence.length === 0 && <p>Not yet.</p>}
+                    {item.evidence.map((entry) => (
+                      <article key={`${entry.href}-${entry.when}`}>
+                        <blockquote>{entry.quote}</blockquote>
+                        <p>
+                          {entry.label} · {formatWhen(entry.when)}
+                          {entry.href && <> · <a href={entry.href} target="_blank" rel="noreferrer">{entry.href.includes("x.com") || entry.href.includes("twitter.com") ? "View on X" : "View source"}</a></>}
+                        </p>
+                      </article>
+                    ))}
+                  </div>
+                )}
+              </li>
               );
             })}
           </ol>
@@ -93,34 +149,53 @@ export default function App() {
           <span /><span /><span />
         </div>
       </article>
-    </main>
+      <p className="summary">{view.note}</p>
+    </section>
   );
 }
 
-const LABELS = {
-  "ship-cryo": "Ship cold proof",
-  "booster-cryo": "Booster cold proof",
-  "ship-fires": "Ship engine tests",
-  "booster-fire": "Booster static fire",
-  target: "Date set",
-  "booster-off-pad": "Off the pad",
-  "ship-to-pad": "Ship to the pad",
-  stack: "Stack the ship",
-  window: "Launch time",
-  authorization: "FAA licence",
-  liftoff: "Liftoff",
-};
-
-function labelFor(id) {
-  return LABELS[id] || id;
+function flight16View(report) {
+  const steps = planSummary(report.items, report.flight.target).map((item) => ({
+    ...item,
+    label: LABELS[item.id] || item.title,
+  }));
+  const day = report.flight.target ? spokenDay(report.flight.target) : "";
+  return {
+    id: "F16",
+    name: "Flight 16",
+    site: report.flight.site,
+    vehicles: `${report.flight.vehicles.ship.name} · ${report.flight.vehicles.booster.name}`,
+    headline: day ? `Estimated ${day}` : "No date yet",
+    note: day
+      ? `Estimated date is the ${day}. These are the things that need to happen, and the dates we expect them.`
+      : "No estimated date yet. These are the things that need to happen.",
+    burn: report.counts.done / report.counts.total,
+    done: report.counts.done,
+    total: report.counts.total,
+    steps,
+  };
 }
 
-function shortTarget(report) {
-  if (!report.flight.target) return "No date yet";
-  const day = formatWhen(report.flight.target);
-  const days = daysUntil(report.flight.target);
-  if (days > 1) return `${day} · ${days} days`;
-  if (days === 1) return `${day} · tomorrow`;
-  if (days === 0) return `${day} · today`;
-  return `${day} · passed`;
+function flight17View() {
+  const done = flight17.steps.filter((item) => item.status === "done").length;
+  return {
+    id: flight17.id,
+    name: flight17.name,
+    site: flight17.site,
+    vehicles: flight17.vehicles,
+    headline: flight17.headline,
+    note: flight17.note,
+    burn: done / flight17.steps.length,
+    done,
+    total: flight17.steps.length,
+    steps: flight17.steps,
+  };
+}
+
+function spokenDay(iso) {
+  const date = new Date(`${iso}T12:00:00Z`);
+  const day = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", day: "numeric" }).format(date));
+  const month = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", month: "long" }).format(date);
+  const ending = day % 100 >= 11 && day % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][day % 10] || "th";
+  return `${day}${ending} of ${month}`;
 }
