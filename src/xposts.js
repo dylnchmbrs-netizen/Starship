@@ -10,7 +10,7 @@ const RULES = {
     "ship-fires": (post) => about(post, "F16") && /ship 43|\bs43\b/i.test(post.text) && /static fire/i.test(post.text),
     "booster-fire": (post) => about(post, "F16") && /booster 23|\bb23\b/i.test(post.text) && /static fire/i.test(post.text),
     "booster-off-pad": (post) => about(post, "F16") && /booster 23|\bb23\b/i.test(post.text) && /returning to the production|returned to the production|left the (?:pad|mount)|off the (?:pad|mount)|roll(?:ing|ed)? back/i.test(post.text),
-    "ship-to-pad": (post) => about(post, "F16") && /ship 43|\bs43\b/i.test(post.text) && /roll(?:ing|ed)? (?:to|out)|at the pad/i.test(post.text),
+    "ship-to-pad": (post) => about(post, "F16") && /ship 43|\bs43\b/i.test(post.text) && /roll(?:ing|ed)? (?:out )?to (?:the )?(?:launch )?pad\b|arrived at (?:starbase )?pad|at the pad/i.test(post.text) && !/production site|highway 4|mega bay|return/i.test(post.text),
     stack: (post) => about(post, "F16") && /stack(?:ed|ing)/i.test(post.text) && /booster/i.test(post.text),
     window: (post) => post.handle === "SpaceX" && /flight 16/i.test(post.text) && /window|liftoff time/i.test(post.text),
     authorization: (post) => about(post, "F16") && /faa/i.test(post.text) && /licen[cs]e/i.test(post.text) && /issued|approved|granted/i.test(post.text),
@@ -114,7 +114,7 @@ function matchingPost(flightId, stepId, posts) {
 function about(post, flightId) {
   const text = post?.text || "";
   if (flightId === "F16") return /booster 23|\bb23\b|ship 43|\bs43\b|flight 16/i.test(text);
-  return /booster 24|\bb24\b|ship 44|\bs44\b|flight 17/i.test(text);
+  return /booster 24|\bb24\b|booster 25|\bb25\b|ship 44|\bs44\b|ship 45|\bs45\b|flight 17/i.test(text);
 }
 
 function blocked(text) {

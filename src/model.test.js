@@ -113,6 +113,39 @@ test("a later booster move completes the post-fire checkpoint", () => {
   assert.equal(report.items.find((item) => item.id === "booster-off-pad").status, "done");
 });
 
+test("a post-flight booster return does not replace the earlier pad departure", () => {
+  const report = assess(record().concat(
+    claim({
+      date: "2026-12-12",
+      effect: { type: "move", from: "pad2", to: "mb1", pieces: [{ vehicle: "B23" }] },
+      summary: "Booster 23 rolled back from Pad 2.",
+    }),
+    claim({
+      date: "2026-12-21",
+      effect: { type: "schedule", flight: "F16", net: "2026-12-21" },
+      summary: "SpaceX is targeting 21 Dec.",
+      sources: [{ url: "https://x.com/SpaceX/status/1", by: "@SpaceX", posted: "2026-12-21" }],
+    }),
+    claim({
+      date: "2026-12-22",
+      effect: { type: "outcome", flight: "F16" },
+      summary: "Flight 16 result recorded.",
+    }),
+    claim({
+      date: "2026-12-22",
+      seq: 1,
+      effect: { type: "move", from: "pad2", to: "mb1", pieces: [{ vehicle: "B23" }] },
+      summary: "Booster 23 returned to the production site after Flight 16.",
+    }),
+  ));
+  const booster = report.items.find((item) => item.id === "booster-off-pad");
+  const liftoff = report.items.find((item) => item.id === "liftoff");
+  assert.equal(booster.status, "done");
+  assert.equal(booster.evidence[0].when, "2026-12-12");
+  assert.equal(liftoff.status, "done");
+  assert.equal(liftoff.evidence[0].when, "2026-12-21");
+});
+
 test("lifting the ship onto the booster is the stack, and a workshop stack is not", () => {
   const stacked = assess(record().concat(claim({
     date: "2026-12-18",
@@ -166,6 +199,12 @@ test("a chopstick visit does not count as the launch rollout", () => {
     summary: "Ship 43 rolled to Pad 2.",
   })));
   assert.equal(rolled.items.find((item) => item.id === "ship-to-pad").status, "done");
+  const arrived = assess(record().concat(claim({
+    date: "2026-12-19",
+    effect: { type: "note", about: { vehicle: "S43" } },
+    summary: "Ship 43 has arrived at Starbase Pad 2 and is parked between the tower and Booster 23.",
+  })));
+  assert.equal(arrived.items.find((item) => item.id === "ship-to-pad").status, "done");
 });
 
 test("post selection keeps the static fire, the date change, the newest note, and SpaceX", () => {

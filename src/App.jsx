@@ -27,7 +27,7 @@ export default function App() {
   const gesture = useRef(null);
   const report = useMemo(() => assess(data.claims), [data]);
   const posts = data.posts || [];
-  const current = page === 0 ? flight16View(report, posts) : flight17View(posts);
+  const current = page === 0 ? flight17View(posts) : flight16View(report, posts);
 
   async function refresh() {
     setBusy(true);
@@ -66,7 +66,7 @@ export default function App() {
     const dx = event.clientX - start.x;
     const dy = event.clientY - start.y;
     if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy)) return;
-    go(dx > 0 ? 1 : 0);
+    go(page === 0 ? 1 : 0);
   }
 
   return (
@@ -78,14 +78,14 @@ export default function App() {
         </button>
       </header>
       <div className="pager" role="tablist" aria-label="Flights">
-        <button type="button" role="tab" aria-selected={page === 0} onClick={() => go(0)}>Flight 16</button>
-        <button type="button" role="tab" aria-selected={page === 1} onClick={() => go(1)}>Flight 17</button>
+        <button type="button" role="tab" aria-selected={page === 0} onClick={() => go(0)}>Flight 17</button>
+        <button type="button" role="tab" aria-selected={page === 1} onClick={() => go(1)}>Flight 16</button>
       </div>
 
       <div className="deck" onPointerDown={onPointerDown} onPointerUp={onPointerUp} onPointerCancel={() => { gesture.current = null; }}>
         <div className="reel" style={{ transform: `translateX(-${page * 100}%)` }}>
-          <FlightSlide view={flight16View(report, posts)} active={page === 0} open={open} onToggle={setOpen} />
-          <FlightSlide view={flight17View(posts)} active={page === 1} open={open} onToggle={setOpen} />
+          <FlightSlide view={flight17View(posts)} active={page === 0} open={open} onToggle={setOpen} />
+          <FlightSlide view={flight16View(report, posts)} active={page === 1} open={open} onToggle={setOpen} />
         </div>
       </div>
     </main>
@@ -162,21 +162,28 @@ function flight16View(report, posts) {
     ...item,
     label: LABELS[item.id] || item.title,
   }));
-  const day = target ? spokenDay(target) : "";
-  const base = day
-    ? `Estimated date is the ${day}. These are the things that need to happen, and the dates we expect them.`
-    : "No estimated date yet. These are the things that need to happen.";
+  const flew = steps.some((item) => item.id === "liftoff" && item.status === "done");
+  const shown = flew
+    ? steps.map((item) => (item.status === "done" ? item : { ...item, status: "done", predicted: false }))
+    : steps;
+  const shownDay = flew ? report.flight.target : target;
+  const day = shownDay ? spokenDay(shownDay) : "";
+  const base = flew
+    ? `Flight 16 flew on the ${day || "21st of December"}. The tower caught both vehicles.`
+    : day
+      ? `Estimated date is the ${day}. These are the things that need to happen, and the dates we expect them.`
+      : "No estimated date yet. These are the things that need to happen.";
   return {
     id: "F16",
     name: "Flight 16",
     site: report.flight.site,
     vehicles: `${report.flight.vehicles.ship.name} · ${report.flight.vehicles.booster.name}`,
-    headline: day ? `Estimated ${day}` : "No date yet",
-    note: noteWithPost(base, posts, "F16"),
-    burn: steps.filter((item) => item.status === "done").length / steps.length,
-    done: steps.filter((item) => item.status === "done").length,
-    total: steps.length,
-    steps,
+    headline: flew ? `Flew ${day || "21st of December"}` : day ? `Estimated ${day}` : "No date yet",
+    note: flew ? base : noteWithPost(base, posts, "F16"),
+    burn: shown.filter((item) => item.status === "done").length / shown.length,
+    done: shown.filter((item) => item.status === "done").length,
+    total: shown.length,
+    steps: shown,
   };
 }
 

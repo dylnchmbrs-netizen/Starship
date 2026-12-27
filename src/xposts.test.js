@@ -26,6 +26,13 @@ test("a booster static fire post closes that step and a bare liftoff does not", 
   assert.equal(byId["booster-off-pad"].evidence[0].when, "2026-12-12");
 });
 
+test("a ship rolling back to the production site does not count as the pad rollout", () => {
+  const [item] = applyFlight16([
+    { id: "ship-to-pad", status: "ahead", evidence: [] },
+  ], [post("8", "TrackingTheSB", "Ship 43 has entered Highway 4 and is rolling towards the Production Site.", 50)]);
+  assert.equal(item.status, "ahead");
+});
+
 test("an x post does not reopen a step that is already done", () => {
   const [item] = applyFlight16([
     { id: "booster-fire", status: "done", evidence: [{ when: "2026-12-11", quote: "Earlier" }] },
