@@ -1,7 +1,959 @@
 {
-  "checkedAt": "2026-12-12T12:54:04.141Z",
-  "sourceUpdated": "2026-12-12T12:12:00+00:00",
+  "checkedAt": "2026-12-27T12:00:38.299Z",
+  "sourceUpdated": "2026-12-24T12:02:00+00:00",
   "claims": [
+    {
+      "id": "c-f028df0098b6",
+      "date": "2026-12-23",
+      "seq": 21,
+      "summary": "A temporary US Coast Guard safety zone for a rocket reentry at Starbase, covering waters of the Gulf of America and South Bay, was published in the Federal Register on 23 Dec 2026 (91 FR 85213, docket USCG-2026-1491). It runs from 21 Dec 2026 through 8 Jan 2027 and can be enforced on one day in that period, announced by Coast Guard broadcasts. The rule does not name a flight. Flight 16's return and catch were already complete on 22 Dec, so the remaining dates do not indicate another planned launch or landing.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "USCG",
+        "filing": "marine",
+        "flight": "F16",
+        "ref": "USCG-2026-1491"
+      },
+      "sources": [
+        {
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26191/safety-zone-gulf-of-america-and-south-bay-starbase-tx",
+          "by": "Federal Register",
+          "posted": "2026-12-23",
+          "quote": "This section is effective from December 21, 2026, through January 8, 2027, but will be subject to enforcement one day during this period."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26191.pdf",
+          "by": "US Government Publishing Office",
+          "posted": "2026-12-23"
+        },
+        {
+          "url": "https://navcen.uscg.gov/broadcast-notice-to-mariners-message?guid=70739228",
+          "by": "US Coast Guard NAVCEN",
+          "posted": "2026-12-22",
+          "quote": "CANCEL CGD-H BNM 0149-26 DTG 181635Z DEC 26 2. STARSHIP REENTRY COMPLETE."
+        }
+      ]
+    },
+    {
+      "id": "c-08eabcf696e1",
+      "date": "2026-12-22",
+      "seq": 16,
+      "summary": "The Pad 2 chopsticks caught both Booster 23 and Ship 43 on Flight 16. Ship 43 reached orbit and deployed its Starlink V3 payload before it returned to Starbase. SpaceX confirmed the ship catch at 19:46:57 UTC (19:46:57 GMT) on 22 Dec.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "outcome",
+        "flight": "F16",
+        "booster": "caught",
+        "ship": "caught",
+        "boosterCatch": true,
+        "shipCatch": true,
+        "orbit": true,
+        "payload": "starlink"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceX/status/2135462114399494413",
+          "by": "@SpaceX",
+          "posted": "2026-12-22",
+          "quote": "Mechazilla catches Starship!"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2135461895800762756",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-22",
+          "quote": "Starship Flight 16 - Ship 43 has been CAUGHT after Booster 23 was also CAUGHT."
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2135461909507797366",
+          "by": "@LabPadre",
+          "posted": "2026-12-22",
+          "quote": "T+22:30:01 Ship 43 was successfully caught by the Chopsticks at Pad 2"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2135123539711697034",
+          "by": "@SpaceX",
+          "posted": "2026-12-21",
+          "quote": "Super Heavy has been caught by Mechazilla!"
+        }
+      ]
+    },
+    {
+      "id": "c-d420e5bd2532",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "Kingston FIR NOTAM A0613/26 activated a restricted debris response area for the launch of SpaceX Starship Flight 16, from 21:00 to 22:55 UTC on 21 Dec 2026, with all flights prohibited in the area. A hazard notice is not a launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A0613/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-MKJK-A0613%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-21",
+          "quote": "RESTRICTED AREA (DEBRIS RESPONSE AREA) ACT DUE LAUNCH OF SPACEX STARSHIP FLT-16"
+        }
+      ]
+    },
+    {
+      "id": "c-d1972b19403b",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "Kingston FIR NOTAM A0614/26 set flow control procedures for SpaceX Starship Flight 16, temporarily suspending overflights from several neighbouring FIRs between 20:05 and 22:55 UTC on 21 Dec 2026. A hazard notice is not a launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A0614/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-MKJK-A0614%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-21",
+          "quote": "FLOW CTL PROC ACT DUE SPACEX STARSHIP FLT-16. TEMPO SUSPENSION OF FLT OPS WI DESIGNATED AIRSPACE."
+        }
+      ]
+    },
+    {
+      "id": "c-af45805e9641",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "Kingston NOTAM A0615/26 temporarily suspended IFR and VFR flights departing Kingston (MKJP) that transition through the Havana FIR, due to SpaceX Starship Flight 16, from 20:25 to 22:55 UTC on 21 Dec 2026. A hazard notice is not a launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A0615/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-MKJP-A0615%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-21",
+          "quote": "TEMPO SUSPENSION OF FLT OPS DUE SPACEX STARSHIP FLT-16. ALL IFR/VFR FLT OPS DEPARTING MKJP THAT TRANSITION THROUGH MUFH ARE SUSPENDED."
+        }
+      ]
+    },
+    {
+      "id": "c-870783535c49",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "Kingston NOTAM A0617/26 temporarily suspended IFR and VFR flights departing Montego Bay (MKJS) that transition through the Havana FIR, due to SpaceX Starship Flight 16, from 20:25 to 22:55 UTC on 21 Dec 2026. A hazard notice is not a launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A0617/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-MKJS-A0617%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-21",
+          "quote": "TEMPO SUSPENSION OF FLT OPS DUE SPACEX STARSHIP FLT-16. ALL IFR/VFR FLT OPS DEPARTING MKJS THAT TRANSITION THROUGH MUFH ARE SUSPENDED."
+        }
+      ]
+    },
+    {
+      "id": "c-0e37875f2b68",
+      "date": "2026-12-20",
+      "seq": 20,
+      "summary": "SpaceX is targeting Flight 16's next launch attempt on Monday, 21 Dec, after a significant leak in the ground-side propellant system during loading led flight controllers to abort the 20 Dec operation. SpaceX expects repairs to be completed quickly and says weather is significantly improved. The 75-minute launch window opens at 3:00 p.m. CT on 21 Dec (21:00 GMT, ending 22:15 GMT). The window is a target, not a guaranteed liftoff.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "schedule",
+        "flight": "F16",
+        "name": "Flight 16 (Starlink 30-1)",
+        "net": "2026-12-21",
+        "site": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceX/status/2134762953823904135",
+          "by": "@SpaceX",
+          "posted": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "c-e97388e705ba",
+      "date": "2026-12-20",
+      "seq": 0,
+      "summary": "Flight 16 reentry danger area MX4 in MMFR is covered by SENEAM NOTAM B6041/26, which replaces B6039/26. The notice lists 19:19 to 22:29 UTC on 22 and 23 Dec 2026 and 5 to 8 Jan 2027. These are reentry hazard windows, not launch dates or launch times.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "SENEAM",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "B6041/26"
+      },
+      "sources": [
+        {
+          "url": "https://notamweb.seneam.gob.mx/",
+          "by": "SENEAM",
+          "posted": "2026-12-20",
+          "quote": "DANGEROUS AREA FOR REENTRY OF ROCKET LAUNCH, SPACEX STARSHIP FLT-16 LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS: AREA MX4:"
+        },
+        {
+          "url": "https://space-notices.com/notice/notam-MMFR-B6041%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-20",
+          "quote": "B6041/26 NOTAMR B6039/26"
+        }
+      ]
+    },
+    {
+      "id": "c-e6789ae98d2e",
+      "date": "2026-12-20",
+      "seq": 0,
+      "summary": "Flight 16 reentry danger area MX3 in MMFR is covered by SENEAM NOTAM B6038/26, which replaces B5983/26. The notice lists 19:14 to 22:29 UTC on 22 and 23 Dec 2026 and 5 to 8 Jan 2027. These are reentry hazard windows, not launch dates or launch times.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "SENEAM",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "B6038/26"
+      },
+      "sources": [
+        {
+          "url": "https://notamweb.seneam.gob.mx/",
+          "by": "SENEAM",
+          "posted": "2026-12-20",
+          "quote": "DANGEROUS AREA FOR REENTRY OF ROCKET LAUNCH, SPACEX STARSHIP FLT-16 LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS: AREA MX3:"
+        },
+        {
+          "url": "https://space-notices.com/notice/notam-MMFR-B6038%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-20",
+          "quote": "B6038/26 NOTAMR B5983/26"
+        }
+      ]
+    },
+    {
+      "id": "c-83f2dd3e5197",
+      "date": "2026-12-20",
+      "seq": 0,
+      "summary": "Flight 16 reentry danger area MX2 in MMFO is covered by SENEAM NOTAM B6037/26, which replaces B5982/26. The notice lists 19:11 to 22:29 UTC on 22 and 23 Dec 2026 and 5 to 8 Jan 2027. These are reentry hazard windows, not launch dates or launch times.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "SENEAM",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "B6037/26"
+      },
+      "sources": [
+        {
+          "url": "https://notamweb.seneam.gob.mx/",
+          "by": "SENEAM",
+          "posted": "2026-12-20",
+          "quote": "DANGEROUS AREA FOR REENTRY OF ROCKET LAUNCH, SPACEX STARSHIP FLT-16 LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS: AREA MX2:"
+        },
+        {
+          "url": "https://space-notices.com/notice/notam-MMFO-B6037%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-20",
+          "quote": "B6037/26 NOTAMR B5982/26"
+        }
+      ]
+    },
+    {
+      "id": "c-0db11210ea3a",
+      "date": "2026-12-20",
+      "seq": 0,
+      "summary": "Flight 16 reentry danger area MX6 in MMFR is covered by SENEAM NOTAM B6040/26, which replaces B5980/26. The notice lists 19:23 to 22:29 UTC on 22 and 23 Dec 2026 and 5 to 8 Jan 2027. These are reentry hazard windows, not launch dates or launch times.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "SENEAM",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "B6040/26"
+      },
+      "sources": [
+        {
+          "url": "https://notamweb.seneam.gob.mx/",
+          "by": "SENEAM",
+          "posted": "2026-12-20",
+          "quote": "DANGEROUS AREA FOR REENTRY OF ROCKET LAUNCH, SPACEX STARSHIP FLT-16 LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS: AREA MX6:"
+        },
+        {
+          "url": "https://space-notices.com/notice/notam-MMFR-B6040%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-20",
+          "quote": "B6040/26 NOTAMR B5980/26"
+        }
+      ]
+    },
+    {
+      "id": "c-274362947569",
+      "date": "2026-12-18",
+      "seq": 20,
+      "summary": "SpaceNotices reported that a new revision of the FAA Starship licence removed the prior revision's sentence prohibiting a reentry ocean contingency landing in the event of a partial stack payload deployment failure. The report does not establish why the wording changed.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notice",
+        "flight": "F16",
+        "ref": "STARSHIP-LICENCE-REVISION-2026-12-18"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceNotices/status/2133982539832234096",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-18",
+          "quote": "A new revision for the Starship FAA license has been released which removes the \"SpaceX may not perform a reentry ocean contingency landing in the event of a partial stack payload deployment failure\" line that got added in the previous revision"
+        }
+      ]
+    },
+    {
+      "id": "c-fbbcaa63c576",
+      "date": "2026-12-18",
+      "seq": 6,
+      "summary": "FAA operations advisory ATCSCC ADVZY 044, 18 Dec 2026, lists airspace planning periods for SpaceX Starship Flight 16 from Starbase, Texas. Launch planning primary 20 Dec 2026 21:00 to 22:55 UTC (same in UK time), backup 21 Dec 2026 21:00 to 22:55 UTC (same in UK time). Reentry planning primary 21 Dec 2026 19:11 to 22:29 UTC (same in UK time), backup 22 Dec 2026 19:11 to 22:29 UTC (same in UK time). These periods are not a licence approval and not a SpaceX launch time. SpaceX's published window remains 20 Dec 21:00 to 22:15 UK.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notice",
+        "flight": "F16",
+        "ref": "ATCSCC-ADVZY-044"
+      },
+      "sources": [
+        {
+          "url": "https://www.fly.faa.gov/adv/adv_spt",
+          "by": "FAA",
+          "posted": "2026-12-18",
+          "quote": "SPACEX STARSHIP FLIGHT-16, STARBASE, TX PRIMARY: 12/20/26 2100Z-2255Z BACKUP: 12/21/26 2100Z-2255Z; SPACEX STARSHIP FLIGHT-16 REENTRY PRIMARY: 12/21/26 1911Z-2229Z BACKUP: 12/22/26 1911Z-2229Z"
+        }
+      ]
+    },
+    {
+      "id": "c-96943a69fa57",
+      "date": "2026-12-18",
+      "seq": 0,
+      "summary": "Four FAA NOTAMs for Mexican airspace (Mexico ACC) set Flight 16 hazard areas, SpaceNotices reported at 22:19 UTC on 18 Dec 2026 (same in UK time). Two reentry areas on Mexico's Pacific side are active 19:14 to 22:29 UTC and 19:19 to 22:29 UTC on 21, 22 and 23 Dec 2026 and 5 to 8 Jan 2027 (same in UK time). A reentry area over the Gulf of Mexico is active 21:00 to 22:55 UTC on 20, 21 and 22 Dec 2026 and 4 to 7 Jan 2027 (same in UK time). A debris area over the same Gulf region runs from 21:00 UTC on 20 Dec 2026 to 22:55 UTC on 7 Jan 2027 (same in UK time). All four have unlimited height. These are hazard windows, not a launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceNotices/status/2134050931775795517",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-18",
+          "quote": "Starship Flight 16 NOTAMs for the Mexican airspace starting on December 20 have been posted"
+        }
+      ]
+    },
+    {
+      "id": "c-6fa66bbc75a4",
+      "date": "2026-12-18",
+      "seq": 0,
+      "summary": "Mexico FIR NOTAM B5981/26 set dangerous area MX4 for the reentry of SpaceX Starship Flight 16, listing 19:19 to 22:29 UTC on 21, 22 and 23 Dec 2026 and 5 to 8 Jan 2027. These are reentry hazard windows, not launch dates or launch times.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "SENEAM",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "B5981/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-MMFR-B5981%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-18",
+          "quote": "DANGEROUS AREA FOR REENTRY OF ROCKET LAUNCH, SPACEX STARSHIP FLT-16"
+        }
+      ]
+    },
+    {
+      "id": "c-69d48d69b84d",
+      "date": "2026-12-18",
+      "seq": 0,
+      "summary": "Mexico FIR NOTAM B5979/26 set dangerous areas A3 MX and B1 MX for the reentry of SpaceX Starship Flight 16, listing 21:00 to 22:55 UTC on 20, 21 and 22 Dec 2026 and 4 to 7 Jan 2027. These are reentry hazard windows, not launch dates or launch times.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "SENEAM",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "B5979/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-MMFR-B5979%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-18",
+          "quote": "DANGEROUS AREA FOR REENTRY OF ROCKET LAUNCH, SPACEX STARSHIP FLT-16"
+        }
+      ]
+    },
+    {
+      "id": "c-ac2c28b16fc7",
+      "date": "2026-12-17",
+      "seq": 0,
+      "summary": "FAA operations advisory ATCSCC ADVZY 111 DCC, 17 Dec 2026, adds a line for SpaceX Starship Flight 16 reentry. Primary 21 Dec 19:11 to 22:29 UTC (same in UK time). Backup 22 Dec 19:11 to 22:29 UTC (same in UK time). This is an operations window, not a launch or reentry time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notice",
+        "flight": "F16",
+        "ref": "ATCSCC-ADVZY-111"
+      },
+      "sources": [
+        {
+          "url": "https://www.fly.faa.gov/adv/adv_spt",
+          "by": "FAA",
+          "posted": "2026-12-17",
+          "quote": "ATCSCC ADVZY 111 DCC 12/17/2026 OPERATIONS PLAN. SPACEX STARSHIP FLIGHT-16 REENTRY PRIMARY: 12/21/26 1911Z-2229Z BACKUP: 12/22/26 1911Z-2229Z"
+        },
+        {
+          "url": "https://x.com/SpaceNotices/status/2133691253627756917",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-17",
+          "quote": "The reentry of Ship 43 ahead of its catch attempt has now also been added to the FAA Operations Advisory"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2133692898784809223",
+          "by": "@LabPadre",
+          "posted": "2026-12-17",
+          "quote": "New launch advisory for SPACEX STARSHIP FLIGHT-16 REENTRY. Dec 21, 13:11 CST to Dec 21, 16:29 CST."
+        }
+      ]
+    },
+    {
+      "id": "c-88bf946a6ca4",
+      "date": "2026-12-17",
+      "seq": 0,
+      "summary": "FAA NOTAM W4445/26 for the Easter Island FIR (SCIZ) sets a zone for SpaceX Starship Flight 16 stage 2, surface to unlimited. It takes effect from 06:27 to 09:52 UTC (same in UK time) on 21 to 23 Dec 2026 and 5 to 8 Jan 2027. The notice is a hazard window, not a launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "W4445/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-SCIZ-W4445%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-17",
+          "quote": "W4445/26 NOTAMN A) SCIZ B) 2612210627 C) 2701080952 D) DEC 21-23 JAN 05-08 0627-0952 E) ZONE...D...ACT DUE TO SPACEX STARSHIP FLT-16 STAGE 2 F) SFC G) UNL"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2133692885740499113",
+          "by": "@LabPadre",
+          "posted": "2026-12-17",
+          "quote": "New NOTAM W4445/26, Easter Island FIR. Dec 21 2026, 00:27 CST to Jan 8 2027, 03:52 CST. SFC to UNL."
+        },
+        {
+          "url": "https://x.com/NotamUpdates/status/2133690042098790787",
+          "by": "@NotamUpdates",
+          "posted": "2026-12-17",
+          "quote": "Update found for Starship16 (Easter Island, Chile)"
+        }
+      ]
+    },
+    {
+      "id": "c-eb1aed258cd1",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "FAA NOTAM R0254/26 for the Santiago oceanic FIR (SCIZ) activates a zone for SpaceX Starship Flight 16 stage 2, daily 06:27 to 09:52 UTC from 21 to 27 Dec 2026. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "R0254/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-SCIZ-R0254%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-16",
+          "quote": "R0254/26 NOTAMN A) SCIZ B) 2612210627 C) 2612270952 D) DLY BTN 0627-0952 E) ZONE ...D... ACT DUE TO SPACEX STARSHIP FLT-16 STAGE 2"
+        }
+      ]
+    },
+    {
+      "id": "c-8acf126f5b08",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "FAA NOTAM A1608/26 for the Tahiti ACC (NTTT) is a new temporary danger area, marked NOTAMN, for space debris reentry of SpaceX Starship Flight 16, daily 06:27 to 09:52 UTC from 21 to 27 Dec 2026. A1601/26 remains a separate notice, 17 to 23 Dec. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A1608/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-NTTT-A1608%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-16",
+          "quote": "A1608/26 NOTAMN B) 2612210627 C) 2612270952 D) 0627-0952 E) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS REENTRY OF SPACEX STARSHIP FLT-16"
+        }
+      ]
+    },
+    {
+      "id": "c-7ed95109e060",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "FAA NOTAM R0247/26 for the Santiago oceanic FIR (SCIZ) activates a zone for SpaceX Starship Flight 16 stage 2, daily 06:27 to 09:52 UTC from 17 to 23 Dec 2026. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "R0247/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-SCIZ-R0247%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-16",
+          "quote": "R0247/26 NOTAMN A) SCIZ B) 2612170627 C) 2612230952 E) ZONE ...D... ACT DUE TO SPACEX STARSHIP FLT-16 STAGE 2"
+        }
+      ]
+    },
+    {
+      "id": "c-6bd449c34e8c",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "FAA operations advisory ATCSCC ADVZY 115 DCC, 16 Dec 2026, lists SpaceX Starship Flight 16 from Starbase under planned launch and reentry. Primary 20 Dec 21:00 to 22:55 UTC (same in UK time). Backup 21 Dec 21:00 to 22:55 UTC (same in UK time). The advisory gives an operations window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notice",
+        "flight": "F16",
+        "ref": "ATCSCC-ADVZY-115"
+      },
+      "sources": [
+        {
+          "url": "https://www.fly.faa.gov/adv/adv_spt",
+          "by": "FAA",
+          "posted": "2026-12-16",
+          "quote": "ATCSCC ADVZY 115 DCC 12/16/2026 OPERATIONS PLAN. SPACEX STARSHIP FLIGHT-16, STARBASE, TX PRIMARY: 12/20/26 2100Z-2255Z BACKUP: 12/21/26 2100Z-2255Z"
+        },
+        {
+          "url": "https://x.com/SpaceNotices/status/2133307597788741811",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-16",
+          "quote": "Starship Flight 16 has been added to the FAA Operations Advisory for NET December 20 at 21:00 UTC"
+        }
+      ]
+    },
+    {
+      "id": "c-36935795d98a",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "FAA NOTAM E4695/26 in the Melbourne FIR (YMMM) covers atmospheric re-entry and ship splashdown of SpaceX Starship Flight 16 rocket stage 2, from 20 Dec 2026 21:08 UTC to 26 Dec 23:30 UTC, daily 21:08 to 23:30 UTC. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "E4695/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-YMMM-E4695%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-16",
+          "quote": "E4695/26 NOTAMN B) 2612202108 C) 2612262330 D) DAILY 2108-2330 E) ATMOSPHERIC RE-ENTRY AND SPLASHDOWN OF SPACEX STARSHIP FLT-16 ROCKET STAGE 2"
+        }
+      ]
+    },
+    {
+      "id": "c-119e4330a592",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "FAA NOTAM R0249/26 for the Santiago oceanic FIR (SCIZ) activates a zone for SpaceX Starship Flight 16 stage 2, daily 06:27 to 09:52 UTC on 26 and 27 Dec 2026. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "R0249/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-SCIZ-R0249%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-16",
+          "quote": "R0249/26 NOTAMN A) SCIZ B) 2612260627 C) 2612270952 D) DLY BTN 0627-0952 E) ZONE ...D... ACT DUE TO SPACEX STARSHIP FLT-16 STAGE 2"
+        }
+      ]
+    },
+    {
+      "id": "c-f33cf6cf5b91",
+      "date": "2026-12-15",
+      "seq": 0,
+      "summary": "FAA NOTAM A4637/26 in the Havana FIR (MUFH), issued 15 Dec 2026 at 18:38 UTC, replaces A4607/26 as the danger zone notice for a space launch from Boca Chica. Daily 21:00 to 22:55 UTC windows are listed for 20, 21 and 22 Dec and 4 to 7 Jan 2027, labelled backup launch dates. The NOTAM text does not name a flight, and its daily hours are a hazard window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A4637/26"
+      },
+      "sources": [
+        {
+          "url": "https://notams.aim.faa.gov/notamSearch/?location=MUFH&notam=A4637%2F26",
+          "by": "FAA",
+          "posted": "2026-12-15",
+          "quote": "A4637/26 NOTAMR A4607/26 Q) MUFH/QRDXX/IV/BO/W/000/999/2107N07944W999 A) MUFH B) 2612202100 C) 2701072255 D) 20 21 22 04 05 06 07 2100/2255 E) DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA IN THE AREAS AHA-B2 MUFH BACKP LAUNCH DATES DIC 20 2100 UTC--DIC 20 2255 UTC DIC 21 2100 UTC--DIC 21 2255 UTC DIC 22 2100 UTC--DIC 22 2255 UTC JAN 04 2100 UTC--JAN 04 2255 UTC JAN 05 2100 UTC--JAN 05 2255 UTC JAN 06 2100 UTC--JAN 06 2255 UTC JAN 07 2100 UTC--JAN 07 2255 UTC"
+        },
+        {
+          "url": "https://space-notices.com/notice/notam-MUFH-A4637%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-15",
+          "quote": "A4637/26 NOTAMR A4607/26 B) 2612202100 C) 2701072255 D) 20 21 22 04 05 06 07 2100/2255 E) DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA"
+        }
+      ]
+    },
+    {
+      "id": "c-e8e2c4a9c942",
+      "date": "2026-12-15",
+      "seq": 0,
+      "summary": "USCG Local Notice to Mariners 60391 lists rocket launching operations near Boca Chica, Texas, for 20 Dec 2026 from 21:00 to 22:55 UTC, with backup windows on 21 and 22 Dec and 4 to 7 Jan 2027 at the same hours. The notice does not name a flight. The hours are a hazard window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "USCG",
+        "filing": "marine",
+        "flight": "F16",
+        "ref": "LNM-60391"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/lnm-60391",
+          "by": "Space Notices",
+          "posted": "2026-12-15",
+          "quote": "On December 20, 2026, between 2100Z and 2255Z, rocket launching operations are scheduled to take place near Boca Chica, TX."
+        }
+      ]
+    },
+    {
+      "id": "c-a18079154627",
+      "date": "2026-12-15",
+      "seq": 0,
+      "summary": "Local notices to mariners for Starship Flight 16, including Ship 43's catch attempt, have been released, according to @SpaceNotices on 15 Dec 2026. The post gives no notice number or window, and a hazard notice is not a launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "USCG",
+        "filing": "marine",
+        "flight": "F16",
+        "ref": "LNM-F16-2026-12-15"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceNotices/status/2132828705122566159",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-15",
+          "quote": "Local notices to mariners for Ship 43's catch attempt and the launch of Starship Flight 16 have been released."
+        }
+      ]
+    },
+    {
+      "id": "c-9003daf89086",
+      "date": "2026-12-15",
+      "seq": 0,
+      "summary": "USCG Local Notice to Mariners 60401 lists hazardous space operations for Starship Flight 16 in a reentry hazard area in the Gulf of America and Laguna Madre. Periods are 21, 22 and 23 Dec 2026 and 5 to 8 Jan 2027, each 19:23 to 22:29 UTC. The notice says the primary Starship landing area is Starbase Tower 2, with an alternate splashdown in the reentry hazard area. The hours are a hazard window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "USCG",
+        "filing": "marine",
+        "flight": "F16",
+        "ref": "LNM-60401"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/lnm-60401",
+          "by": "Space Notices",
+          "posted": "2026-12-15",
+          "quote": "Hazardous Space Operations for Starship Flight 16. The primary Starship vehicle landing area is Starbase Tower 2. The alternate landing includes a splashdown within portions of the Reentry Hazard Area."
+        },
+        {
+          "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+          "by": "US Coast Guard NAVCEN",
+          "posted": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "c-242f545d5e1b",
+      "date": "2026-12-15",
+      "seq": 0,
+      "summary": "USCG Local Notice to Mariners 60396 lists space launch operations for Starship Flight 16, with a high risk hazard area and a hazard area in the Gulf of America and the Caribbean Sea. Primary and backup periods are 20, 21 and 22 Dec 2026 and 4 to 7 Jan 2027, each 21:00 to 22:55 UTC. The hours are a hazard window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "USCG",
+        "filing": "marine",
+        "flight": "F16",
+        "ref": "LNM-60396"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/lnm-60396",
+          "by": "Space Notices",
+          "posted": "2026-12-15",
+          "quote": "Space launch operations, which may be hazardous to surface vessels, will be conducted within portions of the following hazard areas for Starship Flight 16"
+        },
+        {
+          "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+          "by": "US Coast Guard NAVCEN",
+          "posted": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "c-13b720bbccab",
+      "date": "2026-12-15",
+      "seq": 0,
+      "summary": "FAA NOTAM A2079/26 in the Piarco FIR (TTZP) activates a danger area for the SpaceX Starship Flight 16 launch, from 20 Dec 2026 21:00 UTC to 21 Dec 00:35 UTC, with backup dates 21, 22 and 23 Dec. This is the Trinidad and Tobago notice recorded on 15 Dec without a number. The window is a hazard notice, not a SpaceX launch date.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A2079/26"
+      },
+      "sources": [
+        {
+          "url": "https://space-notices.com/notice/notam-TTZP-A2079%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-15",
+          "quote": "A2079/26 NOTAMN B) 2612202100 C) 2612210035 E) DANGER AREA ACTIVATED WITHIN TTZP DUE TO THE SPACE X STARSHIP FLIGHT 16 LAUNCH. BACK UP DATES: 261221 261222 261223"
+        }
+      ]
+    },
+    {
+      "id": "c-0b165c267adf",
+      "date": "2026-12-15",
+      "seq": 0,
+      "summary": "Navigational warning NAVAREA IV 2021/26 from the NGA covers hazardous rocket launching in the Gulf of America, the Caribbean Sea and off Texas, from 20 Dec 2026 21:00 UTC to 22:55 UTC, with alternate 21:00 to 22:55 UTC windows on 21 and 22 Dec and 4 to 7 Jan 2027. The warning does not name a flight. The NGA daily memorandum shows 12 Dec 22:07 UTC above it and Space Notices shows 15 Dec 05:19 UTC, so this record is dated 15 Dec. The hours are a hazard window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "NGA",
+        "filing": "marine",
+        "flight": "F16",
+        "ref": "NAVAREA-IV-2021/26"
+      },
+      "sources": [
+        {
+          "url": "https://msi.nga.mil/NavWarnings?warning=NAVAREA%20IV%202021%2F26",
+          "by": "NGA",
+          "posted": "2026-12-15"
+        },
+        {
+          "url": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202021%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-15",
+          "quote": "150519Z DEC 26 NAVAREA IV 2021/26. GULF OF AMERICA. CARIBBEAN SEA. TEXAS. 1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING 202100Z TO 202255Z DEC, ALTERNATE 2100Z TO 2255Z DAILY 21 AND 22 DEC AND 04 THRU 07 JAN 27"
+        }
+      ]
+    },
+    {
+      "id": "c-cf61942eaf31",
+      "date": "2026-12-14",
+      "seq": 0,
+      "summary": "Havana FIR (MUFH) NOTAM A4606/26 is listed with A4637/26 under SpaceX Starship Flight-16 on slide 42 of the CADENA planning deck of 17 Dec 2026. CiberCuba reports that A4606/26 was updated on 14 Dec 2026 alongside A4607/26, and that it sets cut-off times for accepting traffic, for windows from 4:00 p.m. to 5:55 p.m. Cuba time (21:00 to 22:55 UTC), on routes linking the United States, Mexico, Cuba, Jamaica and Central America, for 20, 21 and 22 Dec 2026 and 4 to 7 Jan 2027. Those hours match A4637/26 and FAA operations advisory ATCSCC ADVZY 115. The notice text was not read. Its window is a hazard notice, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A4606/26"
+      },
+      "sources": [
+        {
+          "url": "https://compass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=57d48daa-bb6b-4755-bfd2-1dad63f7473d",
+          "by": "CADENA",
+          "posted": "2026-12-17",
+          "quote": "SpaceX Starship Flight-16. NOTAMs A4606/26, A4637/26"
+        },
+        {
+          "url": "https://en.cibercuba.com/noticias/2026-12-15-u1-e208933-s27061-nid348177-spacex-prepara-nuevo-vuelo-starship-actualizan",
+          "by": "CiberCuba",
+          "posted": "2026-12-14",
+          "quote": "Two aeronautical notices, internationally known as NOTAMs, were updated on Monday, December 14, to establish preventive safety measures related to space operations. The documents, identified as A4606/26 and A4607/26. The first establishes deadline schedules for the acceptance of air traffic on certain routes connecting the aeronautical regions of the United States, Mexico, Cuba, Jamaica, and Central America. The notices cover the days December 20, 21, and 22, 2026, as well as January 4, 5, 6, and 7, 2027, with security windows between 4:00 and 5:55 p.m., Cuba time, and prior cut-off times for the acceptance of air traffic on certain routes."
+        }
+      ]
+    },
+    {
+      "id": "c-8fa7050c57b5",
+      "date": "2026-12-14",
+      "seq": 0,
+      "summary": "FAA NOTAM A4607/26 in the Havana FIR (MUFH), issued 14 Dec 2026 at 16:08 UTC, replaces A4573/26 as the Flight 16 danger zone notice for the Boca Chica launch area (AHA-B2 MUFH). Daily 21:00 to 22:55 UTC windows are listed for 20, 21 and 22 Dec and 4 to 7 Jan 2027. The NOTAM text does not name a flight, and its daily hours are a hazard window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A4607/26"
+      },
+      "sources": [
+        {
+          "url": "https://notams.aim.faa.gov/notamSearch/?location=MUFH&notam=A4607%2F26",
+          "by": "FAA",
+          "posted": "2026-12-14",
+          "quote": "A4607/26 NOTAMR A4573/26 Q)MUFH/QRDXX/IV/BO/W/000/999/2107N07944W999 A)MUFH B)2612202100 C)2701072255 D)20 21 22 04 05 06 07 2100/2255 E)DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA IN THE AREAS AHA-B2 MUFH"
+        }
+      ]
+    },
+    {
+      "id": "c-6c36900efad1",
+      "date": "2026-12-14",
+      "seq": 0,
+      "summary": "The FAA published a revision of SpaceX's Starship-Super Heavy launch and reentry licence, Licence No. VOL 23-129 Rev. 11.0, issued and effective 14 Dec 2026. NASASpaceflight, Spaceflight Now and SpaceNotices report it as the Flight 16 licence modification, and Flight 16 is no earlier than 20 Dec 2026.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "licence",
+        "flight": "F16",
+        "ref": "VOL-23-129-Rev-11.0"
+      },
+      "sources": [
+        {
+          "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
+          "by": "FAA",
+          "posted": "2026-12-14",
+          "quote": "License No. VOL 23-129 Rev. 11.0. Space Exploration Technologies, Corp. is authorized to conduct launches and reentries of the Starship-Super Heavy vehicle. VOL 23-129 Rev. 11.0 Issued: December 14, 2026. VOL 23-129 Rev. 11.0 Effective: December 14, 2026."
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2132907746559164575",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-15",
+          "quote": "Starship Flight 16 has its regulatory approval! FAA Launch and Reentry License. Launch is NET December 20."
+        },
+        {
+          "url": "https://x.com/SpaceflightNow/status/2132923192842871122",
+          "by": "@SpaceflightNow",
+          "posted": "2026-12-15",
+          "quote": "The latest version of SpaceX's Starship-Super Heavy launch license was published as effective beginning Dec. 14., 2026, paving the way for Starship Flight 16 no earlier than Dec. 20."
+        },
+        {
+          "url": "https://x.com/SpaceNotices/status/2132907382389063941",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-15",
+          "quote": "The Starship launch and reentry license modification for Flight 16 has been published"
+        }
+      ]
+    },
+    {
+      "id": "c-8461bf329080",
+      "date": "2026-12-14",
+      "seq": 0,
+      "summary": "SpaceX posted on 14 Dec 2026 that Flight 16 is targeting launch as early as Sunday, 20 Dec. The post does not name a pad.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "schedule",
+        "flight": "F16",
+        "name": "Flight 16 (Starlink 30-1)",
+        "net": "2026-12-20",
+        "site": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceX/status/2132551060375933140",
+          "by": "@SpaceX",
+          "posted": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c-e67600426c4f",
+      "date": "2026-12-13",
+      "seq": 0,
+      "summary": "Navigational warning NAVAREA IV 2026/26 from the NGA, issued 13 Dec 2026 at 01:17 UTC, covers hazardous operations in the Gulf of America off Texas, from 21 Dec 2026 19:23 UTC to 22:29 UTC, with alternate 19:23 to 22:29 UTC windows on 22 and 23 Dec and 5 to 8 Jan 2027. The warning does not name a flight. The hours are a hazard window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "NGA",
+        "filing": "marine",
+        "flight": "F16",
+        "ref": "NAVAREA-IV-2026/26"
+      },
+      "sources": [
+        {
+          "url": "https://msi.nga.mil/NavWarnings?warning=NAVAREA%20IV%202026%2F26",
+          "by": "NGA",
+          "posted": "2026-12-13"
+        },
+        {
+          "url": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202026%2F26",
+          "by": "Space Notices",
+          "posted": "2026-12-13",
+          "quote": "130117Z DEC 26 NAVAREA IV 2026/26. GULF OF AMERICA. TEXAS. 1. HAZARDOUS OPERATIONS 211923Z TO 212229Z DEC, ALTERNATE 1923Z TO 2229Z DAILY 22 AND 23 DEC AND 05 THRU 08 JAN 27. 2. CANCEL THIS MSG 082329Z JAN 27."
+        },
+        {
+          "url": "https://msi.nga.mil/apology_objects/DailyMemIV.txt",
+          "by": "NGA",
+          "posted": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "c-b57a5a795019",
+      "date": "2026-12-13",
+      "seq": 0,
+      "summary": "A Flight 16 contingency reentry NOTAM, A0119/26 in the Mauritius FIR, covers an Indian Ocean area for \"atmospheric re-entry and splashdown of SpaceX Starship FLT-16\" from 20 to 26 Dec 2026, daily 21:08 to 23:30 UTC, surface to unlimited. It would be used if SpaceX does not send Ship 43 to orbit.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A0119/26"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceNotices/status/2132051115382641035",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-13",
+          "quote": "The first Flight 16 NOTAM for the Indian Ocean contingency reentry area has been published. This will be used if SpaceX decides to not send Ship 43 to orbit during the coast phase"
+        }
+      ]
+    },
     {
       "id": "c-cf675bda3ae3",
       "date": "2026-12-11",
@@ -27,6 +979,28 @@
           "by": "@FronteraSpacial",
           "posted": "2026-12-11",
           "quote": "Se ha actualizado el NOTAM que cubre el área de contingencia de Hawaii, indicando que el vuelo 16 de Starship será no antes del 20 de diciembre"
+        }
+      ]
+    },
+    {
+      "id": "c-b34e4390116f",
+      "date": "2026-12-11",
+      "seq": 0,
+      "summary": "FAA NOTAM A4573/26 in the Havana FIR (MUFH), issued 11 Dec 2026 at 18:18 UTC, replaces A4529/26 as the Flight 16 danger zone notice for the Boca Chica launch area (AHA-B2 MUFH). Its window is 20 to 23 and 28 to 30 Dec 2026, daily 21:00 to 22:55 UTC, so the start moves from 16 Dec to 20 Dec. The NOTAM text does not name a flight, and its daily hours are a hazard window, not a SpaceX launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FAA",
+        "filing": "notam",
+        "flight": "F16",
+        "ref": "A4573/26"
+      },
+      "sources": [
+        {
+          "url": "https://notams.aim.faa.gov/notamSearch/?location=MUFH&notam=A4573%2F26",
+          "by": "FAA",
+          "posted": "2026-12-11",
+          "quote": "A4573/26 NOTAMR A4529/26 Q)MUFH/QRDXX/IV/BO/W/000/999/2107N07944W999 A)MUFH B)2612202100 C)2612302255 D)20 21 22 23 28 29 30 2100/2255 E)DANGER ZONE NOTICE DUE TO SPACE LAUNCH FROM BOCA CHICA IN THE AREAS AHA-B2 MUFH"
         }
       ]
     },
@@ -393,6 +1367,710 @@
           "url": "https://x.com/LabPadre/status/2108219574776656252",
           "by": "@LabPadre",
           "posted": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "c-b941419d9ec6",
+      "date": "2026-12-23",
+      "seq": 10,
+      "summary": "Ship 43 returned to Mega Bay 2 at the Starbase Production Site after its post-Flight 16 rollback. @VickiCocks15 reported at 09:55 UK on 23 Dec that the ship was lowered from the tower and returned to the bay last night, crediting @LabPadre.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "S43"
+          }
+        ],
+        "to": "mb2"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2135675730034123067",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-23",
+          "quote": "Last night, Ship 43 was lowered from the tower and returned to MB-2."
+        },
+        {
+          "url": "https://x.com/ENNEPS/status/2135704962500071557",
+          "by": "@ENNEPS",
+          "posted": "2026-12-23",
+          "quote": "Ship 43 is back home in Mega Bay 2 at the Starbase Production Site, less then 12 hours after its return from orbit to Launch Pad 2, on Flight 16, the first flight where both stages safely returned."
+        }
+      ]
+    },
+    {
+      "id": "c-c15512638735",
+      "date": "2026-12-23",
+      "seq": 7,
+      "summary": "Ship 43's flaps were stowed at Starbase Pad 2 after its Flight 16 tower catch, @TrackingTheSB reported at 01:46 UTC on 23 Dec (01:46 UK), citing NSF Starbase Live.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2135552720467632163",
+          "by": "@TrackingTheSB",
+          "posted": "2026-12-23",
+          "quote": "Ship 43's flaps have been stowed following its catch earlier today!"
+        }
+      ]
+    },
+    {
+      "id": "c-a38c9127cddb",
+      "date": "2026-12-23",
+      "seq": 6,
+      "summary": "Ship 43 arrived back at the Starbase Production Site by 06:09 UTC on 23 Dec (12:09 a.m. CST), completing its rollback from Pad 2 after Flight 16.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "S43"
+          }
+        ],
+        "to": "ringyard"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2135618705178390595",
+          "by": "@TrackingTheSB",
+          "posted": "2026-12-23",
+          "quote": "Ship 43 has arrived back at the Production Site."
+        }
+      ]
+    },
+    {
+      "id": "c-48de8492fa70",
+      "date": "2026-12-23",
+      "seq": 3,
+      "summary": "Following its Flight 16 catch, Ship 43 was lowered onto the ship transport stand (STR) at Starbase Pad 2 by 04:42 UTC on 23 Dec. By 05:20 UTC, it had entered Highway 4 on the way back to the Production Site. Starbase Live showed Ship 43 alongside Booster 25 near the Production buildings at 05:56 UTC.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2135597001849139420",
+          "by": "@Blobifie",
+          "posted": "2026-12-23",
+          "quote": "Ship 43 has been disconnected from the SQD arm and has been lowered onto a transport stand!"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2135606529105506809",
+          "by": "@TrackingTheSB",
+          "posted": "2026-12-23",
+          "quote": "Ship 43 has entered Highway 4 and is rolling towards the Production Site."
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2135607296436903980",
+          "by": "@Blobifie",
+          "posted": "2026-12-23",
+          "quote": "And Ship 43 is now heading back to the build site!!"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2135608224124383345",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-23",
+          "quote": "After returning from space, Ship 43 is returning from Pad 2, heading to the Production Site."
+        }
+      ]
+    },
+    {
+      "id": "c-6f16dd536d62",
+      "date": "2026-12-23",
+      "seq": 1,
+      "summary": "Ship 43 was lowered on the Pad 2 chopsticks toward the ship transport stand (STR) at Starbase between 02:56 and 03:26 UTC on 23 Dec (8:56 to 9:26 p.m. CST on 22 Dec), following its Flight 16 tower catch. NASASpaceflight confirmed on X at 03:08 UTC that Ship 43 was being lowered on Pad 2, and Starbase Live frames at 03:26 and 03:41 UTC showed the ship much lower beside the tower with its base at the stand structure; seating on the stand and chopstick release were not yet confirmed.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2135573199718867123",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-23",
+          "quote": "Ship 43 is being lowered on Pad 2 following its triumphant return."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-23",
+          "quote": "Starbase Live frames at 03:26 and 03:41 UTC showed Ship 43 lowered beside the Pad 2 tower with its base at the ship transport stand structure."
+        }
+      ]
+    },
+    {
+      "id": "c-addf8767dfa3",
+      "date": "2026-12-23",
+      "seq": 0,
+      "summary": "Ship 43's Ship Quick Disconnect (SQD) disconnected at Starbase Pad 2 after post-catch safing on 23 Dec, with NASASpaceflight moderator @nerdplaysgames1 confirming the SQD disconnected at 02:41 UTC and moderator @ErikFraserNSF reporting at 02:55 UTC that the ship was translating in the chopsticks before lowering ahead of placement on the ship transport stand. Starbase Live frames through 02:56 UTC still showed Ship 43 held in the Pad 2 chopsticks with the SQD arm swung clear, not yet lowered onto the stand.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-23",
+          "quote": "SQD disconnected"
+        }
+      ]
+    },
+    {
+      "id": "c-32b040441177",
+      "date": "2026-12-22",
+      "seq": 22,
+      "summary": "The ship transport stand (STR) returned to the launch complex ahead of Ship 43 being lowered onto it.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2135513662563717421",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-22",
+          "quote": "The STR has returned to the launch complex ahead of Ship 43's second landing of the day! Well...more of a lowering, but that doesn't sound as good! ;) @LabPadre"
+        },
+        {
+          "url": "https://x.com/TheAstroN8/status/2135488877712363545",
+          "by": "@TheAstroN8",
+          "posted": "2026-12-22",
+          "quote": "Ship transport stand proceeding down Highway 4 to retrieve Ship 43."
+        }
+      ]
+    },
+    {
+      "id": "c-a4d572cae76a",
+      "date": "2026-12-22",
+      "seq": 21,
+      "summary": "Ship 43 was lowered on the Pad 2 chopsticks and connected to the Ship Quick Disconnect (SQD) for post-catch safing at Starbase on 22 Dec. @lewisknaggs42 reported the SQD connected at 20:29 UTC, @Blobifie confirmed Ship 43 had been lowered with the SQD connected at 20:32 UTC, and @VickiCocks15 reported the ship lowered down the tower with the SQD attached and safed at 20:57 UTC.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2135473543492272522",
+          "by": "@Blobifie",
+          "posted": "2026-12-22",
+          "quote": "Ship 43 has been lowered and the SQD has been connected!"
+        },
+        {
+          "url": "https://x.com/lewisknaggs42/status/2135472931387924576",
+          "by": "@lewisknaggs42",
+          "posted": "2026-12-22",
+          "quote": "@NASASpaceflight SQD now connected"
+        },
+        {
+          "url": "https://x.com/VickiCocks15/status/2135479772889145485",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-22",
+          "quote": "Ship has been brought down the tower a way and the SQD is now attached. She's safe!"
+        }
+      ]
+    },
+    {
+      "id": "c-8b1629871eb7",
+      "date": "2026-12-22",
+      "seq": 19,
+      "summary": "Elon Musk says Ship 43 is in good shape and will be reflown. His post at 20:02 UTC (20:02 GMT) on 22 Dec said this of both the Flight 16 ship and booster, and called it the first time in history that an orbital rocket has been recovered in its entirety.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/elonmusk/status/2135465970013499459",
+          "by": "@elonmusk",
+          "posted": "2026-12-22",
+          "quote": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets. Congratulations to the incredible SpaceX team! Best rocket engineers ever. ✨ Ad Astra ✨"
+        }
+      ]
+    },
+    {
+      "id": "c-f7ad0d81720b",
+      "date": "2026-12-22",
+      "seq": 18,
+      "summary": "Ship 43 was sitting at a slight angle on the Pad 2 chopsticks after its Flight 16 catch and was being moved to the tips of the arms for safing, Blobifie reported at 19:56 UTC (19:56 GMT) on 22 Dec.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2135464637906993621",
+          "by": "@Blobifie",
+          "posted": "2026-12-22",
+          "quote": "Ship 43's sitting at a little bit of an angle on the sticks but its being moved to the tips of the sticks for safing"
+        }
+      ]
+    },
+    {
+      "id": "c-6e1a26411eed",
+      "date": "2026-12-22",
+      "seq": 17,
+      "summary": "Ship 43 arrived at Starbase Pad 2 and was caught by Mechazilla's chopsticks on Flight 16. The ship returned about 22 and a half hours after liftoff. SpaceX posted the catch video at 19:46:57 UTC (19:46:57 GMT) on 22 Dec. At 19:47:20 UTC (19:47:20 GMT), SpaceX said this was the first time an orbital launch vehicle had been fully recovered on the launch pad.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceX/status/2135462114399494413",
+          "by": "@SpaceX",
+          "posted": "2026-12-22",
+          "quote": "Mechazilla catches Starship!"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2135462210201907359",
+          "by": "@SpaceX",
+          "posted": "2026-12-22",
+          "quote": "This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the entire SpaceX team!"
+        },
+        {
+          "url": "https://x.com/TrackingTheSB/status/2135461826146324483",
+          "by": "@TrackingTheSB",
+          "posted": "2026-12-22",
+          "quote": "WE ARE HOME! Ship 43 has been caught by the chopsticks!"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2135461909507797366",
+          "by": "@LabPadre",
+          "posted": "2026-12-22",
+          "quote": "T+22:30:01 Ship 43 was successfully caught by the Chopsticks at Pad 2"
+        }
+      ]
+    },
+    {
+      "id": "c-5a650ffa93d1",
+      "date": "2026-12-22",
+      "seq": 10,
+      "summary": "The ship transport stand (STR) has been staged ahead of Ship 43's planned return to the launch site (RTLS) on Flight 16, @VickiCocks15 reported at 15:21 UK on 22 Dec, crediting @LabPadre. The post does not say where the stand is.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2135395387892441323",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-22",
+          "quote": "The STR has been staged ahead of Ship 43 RTLS."
+        }
+      ]
+    },
+    {
+      "id": "c-34847e9600cc",
+      "date": "2026-12-19",
+      "seq": 1,
+      "summary": "NASASpaceflight's Max Evans reported at 07:44 UK on 19 Dec that Ship 43 seems to carry new heat shield materials for Flight 16. His photos show what appears to be a strip of steel-wool material on both sides of the ship, just above the S43 decals, in the area of the black ablative coating. He also saw what is perhaps steel wool under tile-like TPS on the right aft flap's leeward side, and more TPS tiles on both aft flaps' leeward sides. The report is hedged and the materials are not confirmed.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "at": "ringyard",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/_MaxQ_/status/2134193019335159890",
+          "by": "@_MaxQ_",
+          "posted": "2026-12-19",
+          "quote": "SpaceX seems to have incorporated some new TPS materials onboard Ship 43!"
+        }
+      ]
+    },
+    {
+      "id": "c-fe3007f8d47d",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "Ship 43 has been lifted onto Booster 23 at Starbase Pad 2, making the full stack for Flight 16. NASASpaceflight's Starbase operations team member Colleen (@colleenadastra) posted at 11:37 UTC on 19 Dec 2026 (same in UK time): \"Starship 43 has been lifted onto Booster 23 to create the Full Stack for Flight 16 - NET 12/20\". That confirms stacking is complete. It is NSF's date of NET 20 Dec 2026, not a confirmed launch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/colleenadastra/status/2134251796268998712",
+          "by": "@colleenadastra",
+          "posted": "2026-12-19",
+          "quote": "FULL STACK! Starship 43 has been lifted onto Booster 23 to create the Full Stack for Flight 16 - NET 12/20"
+        }
+      ]
+    },
+    {
+      "id": "c-bfe45dc5cff3",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "The ship quick disconnect arm at Starbase Pad 2 appears to be connected to Ship 43, which remains stacked on Booster 23. NASASpaceflight's stream showed a clear gap between the arm and the ship at about 14:11 GMT on 19 Dec, the arm extended to the ship's quick disconnect port by about 14:26 GMT, and it was still connected at about 14:41 and 14:56 GMT. No venting, flame or vehicle movement was visible. NSF has not yet confirmed the connection.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-19",
+          "quote": "NSF stream frames show the ship quick disconnect arm extended to the ship QD port at about 14:26 GMT and still connected at about 14:56 GMT; no NSF host or moderator confirmation of the connection yet"
+        }
+      ]
+    },
+    {
+      "id": "c-865959fc0e33",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "Ship 43 has been lifted and lowered onto Booster 23 at Starbase Pad 2. NASASpaceflight's stream showed the ship beside the tower at about 10:26 GMT on 19 Dec, its base over Booster 23's hot staging ring at about 10:41 GMT, and seated much lower on the ring by about 10:56 GMT. An NSF moderator said the ship was almost down at about 10:48 GMT. NSF has not yet reported the ship fully down or the chopsticks released.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-19",
+          "quote": "ship almost down (@Flippers79_MGL, moderator)"
+        }
+      ]
+    },
+    {
+      "id": "c-79643b0fbfda",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "Ship 43 appears to be fully stacked on Booster 23 at Starbase Pad 2. NASASpaceflight's stream showed the ship base closing onto the hot staging ring between about 11:11 and 11:41 GMT on 19 Dec, and by about 11:56 GMT the full stack looked seated with the chopstick arm clear of the ship. NSF has not yet confirmed that stacking is complete.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-19",
+          "quote": "NSF stream frame at about 11:56 GMT shows the full stack seated, chopstick arm clear of the ship; no NSF host or moderator confirmation of stacking complete yet"
+        }
+      ]
+    },
+    {
+      "id": "c-7368520c2d3f",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "Ship 43 started rolling from the Starbase ringyard toward the pad by about 06:56 UK on 19 Dec. NSF's stream showed it stationary in the ringyard at about 06:11 UK, then leaving the production area, and by 06:56 UK it was in front of the production office building with escort lights visible. NSF moderators said it was moving and rolling fast.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "ringyard",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-19",
+          "quote": "rolling fast (@Rex_MKR, moderator)"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2134363928826159404",
+          "by": "@SpaceX",
+          "posted": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "c-70b299a4fe94",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "Ship 43 has arrived at Starbase Pad 2 and is parked between the tower and Booster 23. RGV Aerial Photography posted at 08:18 UK on 19 Dec that Ship 43 had arrived and would soon be stacked onto Booster 23. NASASpaceflight's stream showed the ship stationary there in frames from about 08:11 to 08:56 UK, with no lift yet. An NSF moderator said they think the lift will be in the morning for better lighting, but stressed the timing is not known.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/RGVaerialphotos/status/2134201721253658801",
+          "by": "@RGVaerialphotos",
+          "posted": "2026-12-19",
+          "quote": "Ship 43 has arrived. It will soon be stacked onto Booster 23."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-19",
+          "quote": "we think in the morning for better lighting (@Flippers79_MGL, moderator)"
+        }
+      ]
+    },
+    {
+      "id": "c-6140853bebc8",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "Ship 43 has 24 Starlink V3 satellites on board for Flight 16, NASASpaceflight's Max Evans reported at 18:26 UTC on 19 Dec. The ship is stacked on Booster 23 ahead of the launch attempt.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/_MaxQ_/status/2134354651906552151",
+          "by": "@_MaxQ_",
+          "posted": "2026-12-19",
+          "quote": "Booster 23 and Ship 43 have been coupled ahead of tomorrow afternoon's launch window and attempt to recover both stages at Pad 2. 24 Starlink V3 satellites are on board to join the existing constellation in orbit."
+        }
+      ]
+    },
+    {
+      "id": "c-1db912f16d88",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "Ship 43 stacking preparations have started at Starbase Pad 2, with the ship still parked between the tower and Booster 23. NASASpaceflight moderators said \"time to pressurize\" at about 09:29 GMT on 19 Dec, that the stabs were going in at about 09:50 GMT, and that the lift is coming soon. The stream showed the chopstick arm down at the ship in close-up at about 09:56 GMT, and the NSF ticker now confirms Booster 23 and Ship 43 are both at the pad. The lift has not been reported started, and Ship 43 has not been reported set on Booster 23.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-19",
+          "quote": "stabs going in (@KapsaX, moderator); lift soon (@Rex_MKR, moderator)"
+        }
+      ]
+    },
+    {
+      "id": "c-0715f81bb0a2",
+      "date": "2026-12-19",
+      "seq": 0,
+      "summary": "US airspace NOTAMs for the Flight 16 launch attempt on 20 Dec and ship catch attempt on 21 Dec have been released, SpaceNotices reported at 17:25 UTC on 19 Dec. These are airspace notices, not a launch or catch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceNotices/status/2134339282714370475",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-19",
+          "quote": "Starship Flight 16 US Airspace NOTAMs for a launch attempt tomorrow and a ship catch attempt on Monday have been released"
+        }
+      ]
+    },
+    {
+      "id": "c-3ef8c0f3d79d",
+      "date": "2026-12-18",
+      "seq": 24,
+      "summary": "Ship 43 was out of Mega Bay 2 and standing in the Starbase production area by about 23:57 UK on 18 Dec, ahead of the Production to Pad road delay that starts at 11:59 p.m. CT. An NSF moderator on NASASpaceflight's Starbase Live said the ship in view was Ship 43 and that its Starlink satellites were already loaded, saying they did it last night. NSF's stream showed it stationary at about 23:41 and 23:57 UK, and it had not been reported rolling toward Pad 2.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-18",
+          "quote": "They are loaded already, did it last night (@RC_Horseman, moderator)"
+        }
+      ]
+    },
+    {
+      "id": "c-6fc25bbf94ec",
+      "date": "2026-12-18",
+      "seq": 0,
+      "summary": "The Ship 43 move from the Starbase production site to Pad 2 slipped from about noon to midnight on 18 Dec. The City of Starbase now lists one Production to Pad road delay, 11:59 p.m. on 18 Dec to 4:00 a.m. on 19 Dec CT (05:59 to 10:00 UK on 19 Dec), and the earlier 12:00 p.m. to 4:00 p.m. CT delay is no longer listed. NSF Starbase Live moderators @KapsaX and @Rex_MKR said the ship move is at midnight. The city notice names no vehicle, and Ship 43 was still in Mega Bay 2 at about 15:40 UK on 18 Dec.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.starbase.texas.gov/beach-road-access",
+          "by": "City of Starbase",
+          "posted": "2026-12-18",
+          "quote": "Road Delay. Description: Production to Pad. Date: December 18 11:59 PM to December 19 4:00 AM"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-18",
+          "quote": "ship move at midnight (@KapsaX, moderator); roll out is at mid night (@Rex_MKR, moderator)"
+        }
+      ]
+    },
+    {
+      "id": "c-58b3d120804d",
+      "date": "2026-12-17",
+      "seq": 0,
+      "summary": "The Pez loader, laden with Starlink satellites, moved from Starfactory to Mega Bay 2 for Ship 43 on 17 Dec 2026.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2133679332790788130",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-17",
+          "quote": "The Pez loader box, laden with Starlink satellites, leaves Starfactory and heads over to MB-2 and Ship 43."
+        }
+      ]
+    },
+    {
+      "id": "c-702d8d706b72",
+      "date": "2026-12-15",
+      "seq": 15,
+      "summary": "SpaceX's Flight 16 mission page says the ship will deploy 24 Starlink V3 satellites (NSF reported 26 as likely for Ship 43 on 13 Dec).",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "by": "SpaceX",
+          "posted": "2026-12-15",
+          "quote": "Starship will deliver 24 Starlink V3 satellites to orbit"
+        }
+      ]
+    },
+    {
+      "id": "c-47b4ead8dc06",
+      "date": "2026-12-13",
+      "seq": 0,
+      "summary": "Ship 43 is on the back-left work stand in Mega Bay 2 for final checkouts and flight termination system installation; it will next roll to the ringyard so the Starlink Speed Loader can move in, then return to be loaded with what is likely 26 Starlink V3 satellites, according to NASASpaceflight's 13 Dec article.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "S43"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-13"
         }
       ]
     },
@@ -1696,10 +3374,771 @@
       ]
     },
     {
+      "id": "c-24b2681c3d93",
+      "date": "2026-12-23",
+      "seq": 20,
+      "summary": "On Flight 16, only 12 of the 13 engines relit for Booster 23's landing burn, as one of the three center engines attempted to ignite but immediately shut down; the remaining 12 engines compensated and the Pad 2 chopsticks caught Booster 23, NASASpaceflight reports.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-23",
+          "quote": "Only 12 of the 13 engines relit for the landing burn, as one of the three center engines attempted to ignite but immediately shut down."
+        }
+      ]
+    },
+    {
+      "id": "c-ba5370b6c8e3",
+      "date": "2026-12-22",
+      "seq": 20,
+      "summary": "Elon Musk says Booster 23 is in good shape and will be reflown. His post at 20:02 UTC (20:02 GMT) on 22 Dec said this of both the Flight 16 ship and booster.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/elonmusk/status/2135465970013499459",
+          "by": "@elonmusk",
+          "posted": "2026-12-22",
+          "quote": "Both ship and booster are in good shape and will be reflown."
+        }
+      ]
+    },
+    {
+      "id": "c-21c4d8062da8",
+      "date": "2026-12-22",
+      "seq": 6,
+      "summary": "Booster 23 completed its post-Flight 16 rollback from Starbase Pad 2 and arrived back at the Starbase Production site in front of Mega Bay 1 on 22 Dec. Felix Schlang shared a WAI Media photo of the booster back at Production at 11:44 UTC, and NASASpaceflight forum updates reported it in front of Mega Bay 1 with the bay doors opening.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "pad2",
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/FelixSchlang/status/2135340632717586893",
+          "by": "@FelixSchlang",
+          "posted": "2026-12-22",
+          "quote": "After launching on Flight 16 and being successfully caught by Tower 2 Superheavy Booster 23 has returned to the production site!"
+        },
+        {
+          "url": "https://forum.nasaspaceflight.com/index.php?topic=64427.0",
+          "by": "NSF Forum",
+          "posted": "2026-12-22",
+          "quote": "Booster is now in front of MB1. The doors are opening, and a lift is going up."
+        }
+      ]
+    },
+    {
+      "id": "c-6738a169c4b3",
+      "date": "2026-12-22",
+      "seq": 5,
+      "summary": "Booster 23 began rolling back from Starbase Pad 2 toward Production on the booster transport stand (BTR) by about 09:39 UTC on 22 Dec (09:39 GMT, 3:39 a.m. CST), following the earlier chopstick opening at 08:49 UTC. Ahead of departure, @Blobifie reported at 09:33 UTC that Booster 23 was on the transport stand preparing to return to the build site, and NASASpaceflight moderators @KapsaX (09:39 UTC) and @Rex_MKR (09:42 UTC) reported SpaceX live rollout views and drone coverage on the SpaceX feed as Booster 23 cleared the Pad 2 tower and moved away.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2135307620902932953",
+          "by": "@Blobifie",
+          "posted": "2026-12-22",
+          "quote": "Booster 23-1 has been lowered onto the transport stand and is now preparing to make its way back to the build site!"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-22",
+          "quote": "SX live rollout views"
+        }
+      ]
+    },
+    {
+      "id": "c-a5dab552dca4",
+      "date": "2026-12-22",
+      "seq": 4,
+      "summary": "Booster 23 has been set onto the booster transport stand (BTR) at Starbase Pad 2, reported on the transport stand by @AshleyKillip at 08:19 UTC on 22 Dec (2:19 a.m. CST, about T+11 hours after liftoff). NASASpaceflight moderators then reported the Pad 2 chopsticks sliding down at 08:47 UTC (@Flippers79_MGL) and opening and lowering at 08:49 UTC (@Rex_MKR) ahead of Booster 23's rollback to the production site.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/AshleyKillip/status/2135289063058133044",
+          "by": "@AshleyKillip",
+          "posted": "2026-12-22",
+          "quote": "At almost exactly T+ 11 hours after liftoff booster 23 is now on a transport stand after being detanked and made safe on the launch mount."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-22",
+          "quote": "chops slid down a smidge"
+        }
+      ]
+    },
+    {
+      "id": "c-34cb7d7d4cc5",
+      "date": "2026-12-22",
+      "seq": 3,
+      "summary": "Booster 23 was lifted off the Pad 2 launch mount by the chopsticks and lowered toward the booster transport stand (BTR) from about 07:43 UTC on 22 Dec (1:43 a.m. CST), ahead of rollback to the production site. Seating on the stand and chopstick release were not yet confirmed.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Blobifie/status/2135279997237813344",
+          "by": "@Blobifie",
+          "posted": "2026-12-22",
+          "quote": "Booster 23-1 has been lifted out of the OLM!!"
+        },
+        {
+          "url": "https://x.com/lewisknaggs42/status/2135281630478475687",
+          "by": "@lewisknaggs42",
+          "posted": "2026-12-22",
+          "quote": "B23 being lifted off the launch mount and onto the transport stand."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-22",
+          "quote": "down it goes"
+        }
+      ]
+    },
+    {
+      "id": "c-d0dff68bf5c8",
+      "date": "2026-12-22",
+      "seq": 2,
+      "summary": "The booster quick disconnect at Starbase Pad 2 began retracting from Booster 23 on the Pad 2 launch mount at about 06:27 UTC on 22 Dec (12:27 a.m. CST), NASASpaceflight moderator @Flippers79_MGL reported in the Starbase Live chat, ahead of the 3:00 to 8:00 a.m. CST Pad to Production road delay.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-22",
+          "quote": "QD retract , started at 12:27am local"
+        }
+      ]
+    },
+    {
+      "id": "c-f8195f7fa2a1",
+      "date": "2026-12-22",
+      "seq": 0,
+      "summary": "The booster transport stand has been staged beside the Pad 2 launch mount, and the City of Starbase posted a Highway 4 Pad to Production road delay for Booster 23's rollback on Tuesday 22 Dec from 3:00 a.m. to 8:00 a.m. CT (09:00 to 14:00 UK).",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.starbase.texas.gov/beach-road-access",
+          "by": "City of Starbase",
+          "posted": "2026-12-22",
+          "quote": "Road Delay. Description: Pad to Production Date: December 22 3:00 AM to December 22 8:00 AM"
+        },
+        {
+          "url": "https://x.com/SpaceNotices/status/2135171164490121630",
+          "by": "@SpaceNotices",
+          "posted": "2026-12-22",
+          "quote": "A Highway 4 road delay for Booster 23's rollback between 03:00 and 08:00 CT has been posted following the first successful Starship V3 booster catch"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2135172139728953375",
+          "by": "@Blobifie",
+          "posted": "2026-12-22",
+          "quote": "The booster transport stand has been staged beside the OLM and a transport closure has been posted for B23's return!"
+        },
+        {
+          "url": "https://x.com/lewisknaggs42/status/2135172088755306637",
+          "by": "@lewisknaggs42",
+          "posted": "2026-12-22",
+          "quote": "B23 set to roll back to the production site at 3am local in preparation for ship catch tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "c-e9c31917133f",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "Booster 23 was caught by the Starbase tower on Flight 16. SpaceX reported the catch at 21:21:35 UTC on 21 Dec. That is the post time, not a measured catch time.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SpaceX/status/2135123539711697034",
+          "by": "@SpaceX",
+          "posted": "2026-12-21",
+          "quote": "Super Heavy has been caught by Mechazilla!"
+        }
+      ]
+    },
+    {
+      "id": "c-e030beacc2d9",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "Booster 23 is being lowered back onto the Pad 2 launch mount after its Flight 16 catch, NASASpaceflight reported, and LabPadre reported the booster transport ring rolling toward the launch site. Arrival of the transport ring at Pad 2 has not yet been confirmed.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2135126504006660369",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-21",
+          "quote": "SpaceX is already lowering Booster 23 back onto the launch mount."
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2135130129252717020",
+          "by": "@LabPadre",
+          "posted": "2026-12-21",
+          "quote": "After a successful catch of the first Super Heavy V3, the booster transport ring is now rolling to the launch site."
+        }
+      ]
+    },
+    {
+      "id": "c-c04e1623c423",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "After its Flight 16 catch, Booster 23 was lowered from the Pad 2 chopsticks onto the Pad 2 launch mount. Watchers following NASASpaceflight's Starbase Live reported the lowering from about 21:59 UTC and the booster on the mount from about 22:06 UTC on 21 Dec.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2135146239989551193",
+          "by": "@TrackingTheSB",
+          "posted": "2026-12-21",
+          "quote": "Booster 23 has been lowered onto the launch mount and the BQDs have been connected."
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2135134944112656839",
+          "by": "@Blobifie",
+          "posted": "2026-12-21",
+          "quote": "Booster is now inside the launch mount, and is waiting for the hold downs to deploy!"
+        },
+        {
+          "url": "https://x.com/_MaxQ_/status/2135146280191918568",
+          "by": "@_MaxQ_",
+          "posted": "2026-12-21",
+          "quote": "Already back on the launch mount with the QD's hooked up."
+        }
+      ]
+    },
+    {
+      "id": "c-2ca5a577c095",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "The booster quick disconnects were reconnected to Booster 23 on the Pad 2 launch mount by 22:47 UTC on 21 Dec, to offload the remaining propellant, LabPadre reported.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/LabPadre/status/2135145115509309642",
+          "by": "@LabPadre",
+          "posted": "2026-12-21",
+          "quote": "The quick disconnects have connected to Booster 23 to offload the remaining propellant."
+        },
+        {
+          "url": "https://x.com/VickiCocks15/status/2135147182345081316",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-21",
+          "quote": "The BQDs have reconnected to Booster 23 while the Pad is declared safe for the BTR to return for Booster removal."
+        }
+      ]
+    },
+    {
+      "id": "c-0854d8f42d4e",
+      "date": "2026-12-21",
+      "seq": 0,
+      "summary": "Booster 23 was safed on the Pad 2 launch mount by 23:04 UTC on 21 Dec as SpaceX crews headed to the pad, NASASpaceflight reported. The booster transport ring moved toward the launch site and Pad 2 for Booster 23 recovery from about 23:15 UTC, Blobifie, NASASpaceflight, LabPadre and VickiCocks15 reported, with the road reported open by 23:55 UTC.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NASASpaceflight/status/2135149389832409233",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-21",
+          "quote": "Booster 23 is already safed, and SpaceXers are heading to the pad."
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2135152143011295297",
+          "by": "@Blobifie",
+          "posted": "2026-12-21",
+          "quote": "Booster transport stand is heading to the launch site"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2135153179150930254",
+          "by": "@NASASpaceflight",
+          "posted": "2026-12-21",
+          "quote": "Ship 43 is happy in orbit; Booster 23 is about to be greeted by its Booster Transport Stand at Pad 2."
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2135153377239515581",
+          "by": "@LabPadre",
+          "posted": "2026-12-21",
+          "quote": "The booster transport stand is moving to the launch site as recovery ops progress -Lab Cam"
+        }
+      ]
+    },
+    {
+      "id": "c-20c89ba56cf8",
+      "date": "2026-12-18",
+      "seq": 4,
+      "summary": "Booster 23 was lifted by the chopsticks at Starbase Pad 2 and lowered onto the Pad 2 launch mount on the morning of 18 Dec. NSF Starbase Live DVR footage showed it held above the mount at 10:44 UK and with its base down on the mount by about 10:52 UK. The chopsticks had not been confirmed released.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-18",
+          "quote": "NSF Starbase Live DVR: 10:44 UK booster held by the chopsticks above the Pad 2 mount, engines visible; by 10:52 UK base skirt down on the mount. Chopstick release not confirmed."
+        },
+        {
+          "url": "https://x.com/FronteraSpacial/status/2133871610499068332",
+          "by": "@FronteraSpacial",
+          "posted": "2026-12-18",
+          "quote": "¡Booster 23 está siendo colocado en el Pad 2!"
+        },
+        {
+          "url": "https://x.com/XSpacelover/status/2133872534684623128",
+          "by": "@XSpacelover",
+          "posted": "2026-12-18",
+          "quote": "Booster 23 is being lifted on top of Pad 2!"
+        },
+        {
+          "url": "https://x.com/ErnestCalFab/status/2133872701987066079",
+          "by": "@ErnestCalFab",
+          "posted": "2026-12-18",
+          "quote": "El b23 ha sido levantado y está siendo colocado en la plataforma orbital 2."
+        }
+      ]
+    },
+    {
+      "id": "c-e0a81a6d3b04",
+      "date": "2026-12-18",
+      "seq": 3,
+      "summary": "Booster 23 had arrived at Starbase Pad 2 by about 08:11 UK on 18 Dec and was standing beside the launch tower. It had not been lifted onto the launch mount, and an NSF moderator said there had been no chopstick movement.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "mb1",
+        "to": "pad2"
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-18",
+          "quote": "NSF moderator @Flippers79_MGL: no chop movement. Stream frame at 09:00 UK shows a booster standing beside the tower."
+        },
+        {
+          "url": "https://x.com/XSpacelover/status/2133835295464292643",
+          "by": "@XSpacelover",
+          "posted": "2026-12-18",
+          "quote": "Booster 23 is entering the launch site."
+        },
+        {
+          "url": "https://x.com/ifcampoy/status/2133840088127975865",
+          "by": "@ifcampoy",
+          "posted": "2026-12-18",
+          "quote": "el B23 ya está llegando a la zona de lanzamiento orbital 2 de Starbase"
+        },
+        {
+          "url": "https://x.com/ErnestCalFab/status/2133841498470748428",
+          "by": "@ErnestCalFab",
+          "posted": "2026-12-18",
+          "quote": "El b23 colocándose entre los Chopsticks."
+        }
+      ]
+    },
+    {
+      "id": "c-10d593ca6d8e",
+      "date": "2026-12-18",
+      "seq": 2,
+      "summary": "Booster 23 had left the Starbase production site and was rolling toward Starbase Pad 2 by about 07:11 UK on 18 Dec. It was on the road from Mega Bay 1, and it had not yet been reported arriving. @Blobifie reported it heading towards the launch site at 07:16 UK, @LabPadre reported the rollout to the launch site under way at 07:19 UK, and @colleenadastra reported it being transported to Pad 2 ahead of Flight 16 at 07:54 UK.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb1",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-18"
+        },
+        {
+          "url": "https://x.com/Blobifie/status/2133823746221994411",
+          "by": "@Blobifie",
+          "posted": "2026-12-18",
+          "quote": "After moving back into megabay 1 for a day, Booster 23 has once again left megabay 2 and is now heading towards the launch site!!"
+        },
+        {
+          "url": "https://x.com/LabPadre/status/2133824464697618463",
+          "by": "@LabPadre",
+          "posted": "2026-12-18",
+          "quote": "Rollout of Booster 23 to the Launch Site is under way."
+        },
+        {
+          "url": "https://x.com/colleenadastra/status/2133833198329270549",
+          "by": "@colleenadastra",
+          "posted": "2026-12-18",
+          "quote": "Booster 23 is currently being transported to Pad 2 ahead of Flight 16, targeting NET December 20th."
+        }
+      ]
+    },
+    {
+      "id": "c-42f0b4120991",
+      "date": "2026-12-18",
+      "seq": 1,
+      "summary": "Booster 23 was fully outside Mega Bay 1 at Starbase by about 06:56 UK on 18 Dec, clear of the bay doorway, and an NSF moderator reported it moving at about 06:47 UK. It had not been reported reaching the launch site, and its destination has not been confirmed.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb1",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-18",
+          "quote": "@Rex_MKR (MODERATOR): B23 moving. @Rex_MKR (MODERATOR): still moving."
+        },
+        {
+          "url": "https://x.com/AshleyKillip/status/2133809215068332374",
+          "by": "@AshleyKillip",
+          "posted": "2026-12-18",
+          "quote": "Booster 23 getting ready to head down to the Starbase launchpad."
+        },
+        {
+          "url": "https://x.com/Flight2Starship/status/2133818953021411358",
+          "by": "@Flight2Starship",
+          "posted": "2026-12-18",
+          "quote": "Booster 23 has also left Megabay 1 and is rolling to the launch site!!"
+        },
+        {
+          "url": "https://x.com/FronteraSpacial/status/2133818604378325345",
+          "by": "@FronteraSpacial",
+          "posted": "2026-12-18",
+          "quote": "Booster 23 se dirige al Pad 2 en preparación para el vuelo 16."
+        }
+      ]
+    },
+    {
+      "id": "c-3ef2eddf718f",
+      "date": "2026-12-18",
+      "seq": 0,
+      "summary": "Booster 23 started rolling out of Mega Bay 1 at Starbase by about 05:37 UK on 18 Dec, ahead of the morning Production to Pad road delay. It was still in the bay doorway at about 05:58 UK and had not yet cleared the bay.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb1",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/TrackingTheSB/status/2133798817757909283",
+          "by": "@TrackingTheSB",
+          "posted": "2026-12-18",
+          "quote": "Booster 23 is rolling out of Megabay 1 ahead of tonight's road delay."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "c-aa1af1e34cdc",
+      "date": "2026-12-16",
+      "seq": 1,
+      "summary": "The Thursday 17 Dec Production to Pad road delay, 10:00 a.m. to 2:00 p.m. CT (16:00 to 20:00 UK), was removed from the City of Starbase list before the window started. @StarbaseInfos called the delay cancelled.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.starbase.texas.gov/beach-road-access",
+          "by": "City of Starbase",
+          "posted": "2026-12-16",
+          "quote": "Description: Masseys to Production Date: December 16 11:59 PM to December 17 4:00 AM"
+        },
+        {
+          "url": "https://x.com/StarbaseInfos/status/2133337399673364532",
+          "by": "@StarbaseInfos",
+          "posted": "2026-12-16",
+          "quote": "CANCELLED · Starbase road delay. Production to Pad. Was: Dec 17, 10:00 AM to 2:00 PM CT. Removed from the city's list before the window started. Source: City of Starbase"
+        }
+      ]
+    },
+    {
+      "id": "c-ea06de4621f2",
+      "date": "2026-12-16",
+      "seq": 1,
+      "summary": "Booster 23 went back into Mega Bay 1 at Starbase by about 23:30 UK on 16 Dec, reversing its move out of the bay earlier that day. VickiCocks15 reported that it had gone back into the barn, with the load spreader being lifted at the same time. No reason for the return has been given.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "ringyard",
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/FronteraSpacial/status/2133344091895423083",
+          "by": "@FronteraSpacial",
+          "posted": "2026-12-16",
+          "quote": "Booster 23 ha regresado a la MegaBay 1 y el cierre intermitente de mañana ha sido removido"
+        },
+        {
+          "url": "https://x.com/VickiCocks15/status/2133347680822952412",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-16",
+          "quote": "Confusing! Booster 23 has gone back into the barn...with the load spreader being lifted at the same time. @LabPadre"
+        }
+      ]
+    },
+    {
+      "id": "c-92eaf305a494",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "Booster 23 left Mega Bay 1 at Starbase by about 13:41 UK on 16 Dec, after sitting in the open bay doorway earlier in the afternoon UK time. The NASASpaceflight Starbase Live stream showed the booster standing outside the bay at about 14:00 UK. Its destination has not been stated.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "mb1",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "c-12885786a4e1",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "Earlier report: the 17 Dec Production to Pad road delay was reported for Booster 23 to move to the pad, VickiCocks15 reported. A road delay window is not a confirmed rollout. That delay is no longer the latest record for the road.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "sfc",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2133237832953241927",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-16",
+          "quote": "Booster 23 to the Pad tomorrow, 17th December, between 10:00 and 14:00."
+        },
+        {
+          "url": "https://forum.nasaspaceflight.com/index.php?topic=66703.msg2849261#msg2849261",
+          "by": "NSF Forum",
+          "posted": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "c-c42b1fcf949e",
+      "date": "2026-12-16",
+      "seq": 0,
+      "summary": "Booster 23 was staging in the ring yard at the Starbase production site on 16 Dec, after leaving Mega Bay 1. VickiCocks15 reported that it is the first booster to carry decals.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "mb1",
+        "to": "ringyard"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/VickiCocks15/status/2133237594024517986",
+          "by": "@VickiCocks15",
+          "posted": "2026-12-16",
+          "quote": "Booster 23 has left MB-1, staging in the Ring Yard...and guess what? She has become the first Booster to have decals!"
+        },
+        {
+          "url": "https://forum.nasaspaceflight.com/index.php?topic=65670.msg2849266#msg2849266",
+          "by": "NSF Forum",
+          "posted": "2026-12-16",
+          "quote": "Super Heavy Booster 23 has left Megabay 1 ahead of rollout and it has received 'B23' decals!!"
+        },
+        {
+          "url": "https://x.com/Rex_MKR/status/2133206985474499003",
+          "by": "@Rex_MKR",
+          "posted": "2026-12-16",
+          "quote": "BOOSTER 23 HAS DECALS!"
+        }
+      ]
+    },
+    {
+      "id": "c-262bc0b6218c",
+      "date": "2026-12-12",
+      "seq": 2,
+      "summary": "Booster 23 rolled back to Mega Bay 1 after its 11 Dec static fire, for flight termination system installation and final checkouts ahead of Flight 16, NASASpaceflight reported on 13 Dec.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-13"
+        }
+      ]
+    },
+    {
       "id": "c-e5ee3b945a4c",
       "date": "2026-12-12",
       "seq": 0,
-      "summary": "After Booster 23's static fire, the City of Starbase listed two road delays: Pad to Production on 12 Dec from 8:30 a.m. to 12:30 p.m. CT (14:30 to 18:30 UK), then Production to Massey's from 11:59 p.m. CT on 12 Dec to 4:00 a.m. CT on 13 Dec, first reported by @TrackingTheSB. The city notice names no vehicle; a community account says B23 will roll back to the production site for final prelaunch work.",
+      "summary": "After Booster 23's static fire, the City of Starbase listed two road delays: Pad to Production on 12 Dec from 8:30 a.m. to 12:30 p.m. CT (14:30 to 18:30 UK), then Production to Massey's from 11:59 p.m. CT on 12 Dec to 4:00 a.m. CT on 13 Dec, first reported by @TrackingTheSB. The city notice names no vehicle.",
       "confidence": "confirmed",
       "effect": {
         "type": "note",
@@ -1720,6 +4159,74 @@
           "by": "City of Starbase",
           "posted": "2026-12-12",
           "quote": "Description: Pad to Production Date: December 12 8:30 AM to December 12 12:30 PM"
+        }
+      ]
+    },
+    {
+      "id": "c-df67a4d91fa5",
+      "date": "2026-12-12",
+      "seq": 0,
+      "summary": "Booster 23 was lifted off the orbital launch mount at Starbase Pad 2 on 12 Dec and held high on the tower chopsticks, seen on the NASASpaceflight Starbase Live stream by about 12:41 UK (6:41 a.m. CT). @Flight2Starship said the booster has been lifted to catch height and is going to roll back to Mega Bay 1 for final checkouts ahead of Flight 16.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "note",
+        "at": "pad2",
+        "about": {
+          "type": "vehicle",
+          "vehicle": "B23"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-12",
+          "quote": "Lift! Lift! Lift!"
+        },
+        {
+          "url": "https://x.com/Flight2Starship/status/2131731766180483481",
+          "by": "@Flight2Starship",
+          "posted": "2026-12-12",
+          "quote": "Booster 23 has been lifted to catch height at Pad 2. It is going to rollback to Megabay 1 for final checkouts ahead of launch."
+        }
+      ]
+    },
+    {
+      "id": "c-7a6c7de01b96",
+      "date": "2026-12-12",
+      "seq": 0,
+      "summary": "Booster 23 rolled back from Starbase Pad 2 on 12 Dec, leaving the tower on its transport ring and heading down Highway 4 by about 15:50 UK (9:50 a.m. CT), seen on the NASASpaceflight Starbase Live stream. @Flight2Starship said it is returning to Mega Bay 1 for final checkouts ahead of Flight 16.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "roll",
+        "pieces": [
+          {
+            "type": "vehicle",
+            "vehicle": "B23"
+          }
+        ],
+        "from": "pad2",
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+          "by": "NASASpaceflight",
+          "posted": "2026-12-12",
+          "quote": "B23 rolling"
+        },
+        {
+          "url": "https://x.com/sparkyinfinity/status/2131778818579042358",
+          "by": "@sparkyinfinity",
+          "posted": "2026-12-12",
+          "quote": "Booster 23 is rolling on Hwy 4!"
+        },
+        {
+          "url": "https://x.com/Flight2Starship/status/2131731766180483481",
+          "by": "@Flight2Starship",
+          "posted": "2026-12-12",
+          "quote": "Booster 23 has been lifted to catch height at Pad 2. It is going to rollback to Megabay 1 for final checkouts ahead of launch."
         }
       ]
     },
@@ -2783,28 +5290,6 @@
       ]
     },
     {
-      "id": "c-7b6c1750d46c",
-      "date": "2026-09-08",
-      "seq": 0,
-      "summary": "Booster 23's LOX landing tank arrived inside Mega Bay 1 on 8 September; installation took place during 8 to 9 September 2026.",
-      "confidence": "confirmed",
-      "effect": {
-        "type": "note",
-        "at": "mb1",
-        "about": {
-          "type": "vehicle",
-          "vehicle": "B23"
-        }
-      },
-      "sources": [
-        {
-          "url": "https://starship-timeline.pages.dev/",
-          "by": "Starship V3 booster timeline",
-          "posted": "2026-11-17"
-        }
-      ]
-    },
-    {
       "id": "c-cf88d6f1d4ac",
       "date": "2026-09-08",
       "seq": 0,
@@ -2832,6 +5317,32 @@
       ]
     },
     {
+      "id": "c-6fb769831219",
+      "date": "2026-09-08",
+      "seq": 0,
+      "summary": "Booster 23's LOX landing tank arrived inside Mega Bay 1 on 8 September; installation took place during 8 to 9 September 2026.",
+      "confidence": "confirmed",
+      "effect": {
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "LOX-landing-tank"
+          }
+        ],
+        "to": "mb1"
+      },
+      "sources": [
+        {
+          "url": "https://starship-timeline.pages.dev/",
+          "by": "Starship V3 booster timeline",
+          "posted": "2026-11-17"
+        }
+      ]
+    },
+    {
       "id": "c-5bfeab2f8506",
       "date": "2026-09-01",
       "seq": 0,
@@ -2853,18 +5364,22 @@
       ]
     },
     {
-      "id": "c-44d95a5a9cb5",
+      "id": "c-348a5edb5c95",
       "date": "2026-08-31",
       "seq": 0,
       "summary": "Booster 23's transfer tube arrived inside Mega Bay 1 and was raised to an upright position.",
       "confidence": "confirmed",
       "effect": {
-        "type": "note",
-        "at": "mb1",
-        "about": {
-          "type": "vehicle",
-          "vehicle": "B23"
-        }
+        "type": "move",
+        "how": "transport",
+        "pieces": [
+          {
+            "type": "slot",
+            "vehicle": "B23",
+            "slot": "transfer-tube"
+          }
+        ],
+        "to": "mb1"
       },
       "sources": [
         {
@@ -3117,44 +5632,134 @@
           "posted": "2026-11-17"
         }
       ]
+    },
+    {
+      "id": "c-a7a260da3053",
+      "date": "2026-11-23",
+      "seq": 0,
+      "summary": "FCC Experimental Licensing System Special Temporary Authority application (application sequence 156489, signed 23 Nov 2026, pending, no call sign yet) from SpaceX for Starship launch vehicle communications for the Starlink g31-4 mission launching from Starbase, TX. It uses information from application 2050-EX-ST-2026. Requested operation is 10 Dec 2026 to 10 Jun 2027. Station locations are all in Boca Chica, Texas, described as Starbase TX Orbital Pad; the form does not name Pad 1, Pad 2 or LC-39A. LunarCitizens identifies this mission as Flight 17 and says the previous application, 2050-EX-ST-2026, lists Flight 16 (Starlink G31-3) at Starbase for 25 Nov 2026 to 25 May 2027. The requested window is not a launch date, and SpaceX has not announced the pad.",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "filing",
+        "agency": "FCC",
+        "filing": "experimental",
+        "flight": "F17"
+      },
+      "sources": [
+        {
+          "url": "https://apps.fcc.gov/oetcf/els/reports/STA_Print.cfm?mode=initial&application_seq=156489&RequestTimeout=1000",
+          "by": "FCC",
+          "posted": "2026-11-23"
+        },
+        {
+          "url": "https://x.com/LunarCitizens/status/2125015073026638209",
+          "by": "@LunarCitizens",
+          "posted": "2026-11-23"
+        },
+        {
+          "url": "https://x.com/Gatewaytomarsco/status/2124967471484490020",
+          "by": "@Gatewaytomarsco",
+          "posted": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "c-866901fbc155",
+      "date": "2026-11-23",
+      "seq": 0,
+      "summary": "Identify Flight 17 as Starship Flight 17. LunarCitizens and the 23 Nov FCC STA application for Starlink g31-4 treat that mission as the next flight after Flight 16 (Starlink G31-3).",
+      "confidence": "unconfirmed",
+      "effect": {
+        "type": "identify",
+        "subject": {
+          "type": "flight",
+          "id": "F17",
+          "name": "Flight 17"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://x.com/LunarCitizens/status/2125015073026638209",
+          "by": "@LunarCitizens",
+          "posted": "2026-11-23"
+        },
+        {
+          "url": "https://apps.fcc.gov/oetcf/els/reports/STA_Print.cfm?mode=initial&application_seq=156489&RequestTimeout=1000",
+          "by": "FCC",
+          "posted": "2026-11-23"
+        },
+        {
+          "url": "https://x.com/NASASpaceflight/status/2124653947994702178",
+          "by": "@NASASpaceflight",
+          "posted": "2026-11-22"
+        }
+      ]
     }
   ],
   "posts": [
     {
-      "id": "2131585145987600419",
-      "name": "StarshipTracking",
+      "id": "2135675730034123067",
+      "handle": "VickiCocks15",
+      "text": "Last night, Ship 43 was lowered from the tower and returned to MB-2. If you watch the clip closely, there's a hint to my next, upcoming clip... Not the only large vehicle on the road last night... @LabPadre",
+      "createdAt": "2026-12-23",
+      "ms": 1798019747000,
+      "href": "https://x.com/VickiCocks15/status/2135675730034123067"
+    },
+    {
+      "id": "2135704962500071557",
+      "handle": "ENNEPS",
+      "text": "Ship 43 is back home in Mega Bay 2 at the Starbase Production Site, less then 12 hours after its return from orbit to Launch Pad 2, on Flight 16, the first flight where both stages safely returned. @NASASpaceflight | https://nsf.live/starbase",
+      "createdAt": "2026-12-23",
+      "ms": 1798026717000,
+      "href": "https://x.com/ENNEPS/status/2135704962500071557"
+    },
+    {
+      "id": "2135552720467632163",
       "handle": "TrackingTheSB",
-      "avatar": "https://pbs.twimg.com/profile_images/2122552796767555584/PBxiOqGV_normal.jpg",
-      "createdAt": "2026-12-12T03:01:16.000Z",
-      "text": "Following Booster 23's static fire, a road delay was posted for tomorrow morning. Additionally, a road delay was posted from Production to Masseys.",
-      "href": "https://x.com/TrackingTheSB/status/2131585145987600419"
+      "text": "Ship 43's flaps have been stowed following its catch earlier today! Follow Our Journey: https://starship-tracking.com/ 📸NSF | Starbase Live | https://nsf.live/starbase #Tracking ⁠#Starship #Starbase #SpaceX",
+      "createdAt": "2026-12-23",
+      "ms": 1797990419000,
+      "href": "https://x.com/TrackingTheSB/status/2135552720467632163"
     },
     {
-      "id": "2131500974233534973",
-      "name": "NSF - NASASpaceflight.com",
+      "id": "2135618705178390595",
+      "handle": "TrackingTheSB",
+      "text": "Ship 43 has arrived back at the Production Site. Follow Our Journey: https://starship-tracking.com/ 📸NSF | Starbase Live | https://nsf.live/starbase #Tracking ⁠#Starship #Starbase #SpaceX",
+      "createdAt": "2026-12-23",
+      "ms": 1798006151000,
+      "href": "https://x.com/TrackingTheSB/status/2135618705178390595"
+    },
+    {
+      "id": "2135597001849139420",
+      "handle": "Blobifie",
+      "text": "Ship 43 has been disconnected from the SQD arm and has been lowered onto a transport stand!",
+      "createdAt": "2026-12-23",
+      "ms": 1798000977000,
+      "href": "https://x.com/Blobifie/status/2135597001849139420"
+    },
+    {
+      "id": "2135606529105506809",
+      "handle": "TrackingTheSB",
+      "text": "Ship 43 has entered Highway 4 and is rolling towards the Production Site. Follow Our Journey: https://starship-tracking.com/ 📸NSF | Starbase Live | https://nsf.live/starbase #Tracking ⁠#Starship #Starbase #SpaceX",
+      "createdAt": "2026-12-23",
+      "ms": 1798003248000,
+      "href": "https://x.com/TrackingTheSB/status/2135606529105506809"
+    },
+    {
+      "id": "2135607296436903980",
+      "handle": "Blobifie",
+      "text": "And Ship 43 is now heading back to the build site!!",
+      "createdAt": "2026-12-23",
+      "ms": 1798003431000,
+      "href": "https://x.com/Blobifie/status/2135607296436903980"
+    },
+    {
+      "id": "2135608224124383345",
       "handle": "NASASpaceflight",
-      "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg",
-      "createdAt": "2026-12-11T21:26:48.000Z",
-      "text": "STATIC FIRE! Booster 23 fires up ahead of Starship Flight 16 from Starbase Pad 2.",
-      "href": "https://x.com/NASASpaceflight/status/2131500974233534973"
-    },
-    {
-      "id": "2131354767951634755",
-      "name": "What about it!?",
-      "handle": "FelixSchlang",
-      "avatar": "https://pbs.twimg.com/profile_images/1867231716043018240/0c-Gkdj6_normal.jpg",
-      "createdAt": "2026-12-11T11:45:49.000Z",
-      "text": "Booster 23 is preparing for a static fire test. Beach closure starts at 6AM and runs until 6PM. Flight 16 is expected NET December 20th",
-      "href": "https://x.com/FelixSchlang/status/2131354767951634755"
-    },
-    {
-      "id": "2129625872361525345",
-      "name": "SpaceX",
-      "handle": "SpaceX",
-      "avatar": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_normal.jpg",
-      "createdAt": "2026-12-06T17:15:49.000Z",
-      "text": "Full duration six-engine static fire with Starship 43",
-      "href": "https://x.com/SpaceX/status/2129625872361525345"
+      "text": "After returning from space, Ship 43 is returning from Pad 2, heading to the Production Site. https://nsf.live/starbase",
+      "createdAt": "2026-12-23",
+      "ms": 1798003652000,
+      "href": "https://x.com/NASASpaceflight/status/2135608224124383345"
     }
   ]
 }

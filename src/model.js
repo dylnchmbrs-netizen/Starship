@@ -74,8 +74,11 @@ const CHECKPOINTS = [
     resolve: (claims) => {
       const fire = findTest(claims, "B23", "static-fire");
       if (!fire) return waiting();
-      const later = claims.filter((claim) => after(claim, fire) && aboutVehicle(claim, "B23"));
-      const moved = later.find((claim) => claim.effect?.type === "move" && claim.effect.from === "pad2");
+      const outcome = flightOutcome(claims);
+      const later = claims.filter((claim) => after(claim, fire) && aboutVehicle(claim, "B23") && beforeOutcome(claim, outcome));
+      const moved = later
+        .filter((claim) => claim.effect?.type === "move" && claim.effect.from === "pad2")
+        .sort(oldestFirst)[0];
       if (moved) return done([evidence(moved)], "The booster has left Pad 2.");
       const motion = later.find((claim) => /road delay|roll(?:ing|ed)? back|rollback/i.test(claim.summary));
       if (motion) {
@@ -91,11 +94,12 @@ const CHECKPOINTS = [
     resolve: (claims) => {
       const fire = findTest(claims, "S43", "static-fire");
       if (!fire) return waiting();
+      const outcome = flightOutcome(claims);
       const rollout = claims
-        .filter((claim) => claim.effect?.type === "move" && wholeVehicle(claim, "S43") && /^pad\d?$/.test(claim.effect.to || "") && after(claim, fire))
+        .filter((claim) => after(claim, fire) && beforeOutcome(claim, outcome) && shipReachedPad(claim))
         .sort(newestFirst)[0];
       if (!rollout) return waiting();
-      const left = claims.find((claim) => claim.effect?.type === "move" && wholeVehicle(claim, "S43") && /^pad/.test(claim.effect.from || "") && after(claim, rollout));
+      const left = claims.find((claim) => claim.effect?.type === "move" && wholeVehicle(claim, "S43") && /^pad/.test(claim.effect.from || "") && after(claim, rollout) && beforeOutcome(claim, outcome));
       if (left) return waiting();
       return done([evidence(rollout)], "The ship is recorded at the launch pad.");
     },
@@ -138,9 +142,12 @@ const CHECKPOINTS = [
     title: "Liftoff",
     pending: "Weather, the range, and the countdown still have to line up.",
     resolve: (claims) => {
-      const outcome = claims.find((claim) => claim.effect?.type === "outcome" && claim.effect.flight === FLIGHT_ID);
+      const outcome = flightOutcome(claims);
       if (!outcome) return waiting();
-      return done([evidence(outcome)], "A result is recorded for this flight.");
+      const item = evidence(outcome);
+      const schedule = latestSchedule(claims);
+      if (schedule) item.when = scheduleDate(schedule);
+      return done([item], "A result is recorded for this flight.");
     },
   },
 ];
@@ -404,6 +411,26 @@ function brief(text) {
 
 function blob(claim) {
   return `${claim.summary || ""} ${(claim.sources || []).map((source) => source.quote || "").join(" ")}`;
+}
+
+function flightOutcome(claims) {
+  return (claims || []).find((claim) => claim.effect?.type === "outcome" && claim.effect.flight === FLIGHT_ID) || null;
+}
+
+function beforeOutcome(claim, outcome) {
+  if (!outcome) return true;
+  return claim.date < outcome.date || (claim.date === outcome.date && (claim.seq || 0) < (outcome.seq || 0));
+}
+
+function shipReachedPad(claim) {
+  if (claim.effect?.type === "move" && wholeVehicle(claim, "S43") && /^pad\d?$/.test(claim.effect.to || "")) return true;
+  const text = claim.summary || "";
+  if (!/ship 43/i.test(text) || /return|catch|rollback|after (?:its|the) flight/i.test(text)) return false;
+  return /arrived at (?:starbase )?pad|toward the pad|parked between the tower/i.test(text);
+}
+
+function oldestFirst(a, b) {
+  return a.date.localeCompare(b.date) || (a.seq || 0) - (b.seq || 0);
 }
 
 function newestFirst(a, b) {
