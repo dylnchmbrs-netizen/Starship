@@ -17,11 +17,13 @@ const RULES = {
     liftoff: (post) => /flight 16/i.test(post.text) && /liftoff|lifted off/i.test(post.text) && !/falcon/i.test(post.text),
   },
   F17: {
-    arrive: (post) => /booster 24|\bb24\b/i.test(post.text) && /arriv|welcome to florida|port canaveral/i.test(post.text) && !/will arrive|before it arrives/i.test(post.text),
+    arrived: (post) => /booster 24|\bb24\b/i.test(post.text) && /arriv|welcome to florida|port canaveral|turn basin/i.test(post.text) && !/will arrive|before it arrives/i.test(post.text),
+    tanking: (post) => /booster 24|\bb24\b/i.test(post.text) && /tanking|propellant load/i.test(post.text),
+    "ship-fire": (post) => /ship 44|\bs44\b/i.test(post.text) && /static fire/i.test(post.text) && !/no static fire|not a static fire/i.test(post.text),
+    "ship-florida": (post) => /ship 44|\bs44\b/i.test(post.text) && /florida|kennedy|canaveral|39a/i.test(post.text) && /arriv|offload|sail|barge/i.test(post.text),
     engines: (post) => /booster 24|\bb24\b/i.test(post.text) && /engines? (?:are |have been )?(?:fitted|installed)|raptors? installed/i.test(post.text),
     "booster-fire": (post) => /booster 24|\bb24\b/i.test(post.text) && /static fire/i.test(post.text),
-    "ship-to-pad": (post) => /ship 44|\bs44\b/i.test(post.text) && /pad/i.test(post.text) && /roll/i.test(post.text),
-    stack: (post) => /stack/i.test(post.text) && /ship 44|flight 17|booster 24/i.test(post.text),
+    rehearsal: (post) => /wet dress|fueling rehearsal|\bwdr\b/i.test(post.text) && /flight 17|booster 24|ship 44|39a/i.test(post.text),
     liftoff: (post) => /flight 17/i.test(post.text) && /liftoff|lifted off/i.test(post.text),
   },
 };

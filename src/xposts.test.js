@@ -42,14 +42,14 @@ test("an x post does not reopen a step that is already done", () => {
 
 test("booster 24 arriving in florida closes the arrival step and not the engine step", () => {
   const steps = applyFlight17([
-    { id: "arrive", status: "ahead", when: "2026-12-16", predicted: true, evidence: [] },
-    { id: "engines", status: "ahead", when: "2027-01-20", predicted: true, evidence: [] },
+    { id: "arrived", status: "ahead", when: "2026-12-16", predicted: true, evidence: [] },
+    { id: "engines", status: "ahead", when: "2027-01-18", predicted: true, evidence: [] },
     { id: "sailed", status: "done", when: "2026-12-08", predicted: false, evidence: [{ quote: "Left" }] },
   ], posts);
   const byId = Object.fromEntries(steps.map((step) => [step.id, step]));
-  assert.equal(byId.arrive.status, "done");
-  assert.equal(byId.arrive.predicted, false);
-  assert.equal(byId.arrive.when, "2026-12-12");
+  assert.equal(byId.arrived.status, "done");
+  assert.equal(byId.arrived.predicted, false);
+  assert.equal(byId.arrived.when, "2026-12-12");
   assert.equal(byId.engines.status, "ahead");
   assert.equal(byId.sailed.evidence[0].quote, "Left");
 });
